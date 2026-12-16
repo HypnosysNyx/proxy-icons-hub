@@ -1,0 +1,446 @@
+{
+  "name": "cc63 ICON",
+  "description": "适用于 Sub-Store / Surge 的精简图标库",
+  "icons": [
+    {
+      "name": "BaJie",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/BaJie.png"
+    },
+    {
+      "name": "Bitz",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/Bitz.png"
+    },
+    {
+      "name": "CTC",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/CTC.png"
+    },
+    {
+      "name": "DanTa",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/DanTa.png"
+    },
+    {
+      "name": "FlowerCloud",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/FlowerCloud.png"
+    },
+    {
+      "name": "Kuromis",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/Kuromis.png"
+    },
+    {
+      "name": "MESL",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/MESL.png"
+    },
+    {
+      "name": "Nexitally",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/Nexitally.png"
+    },
+    {
+      "name": "Singbox",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/Singbox.png"
+    },
+    {
+      "name": "Smart",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/Smart.png"
+    },
+    {
+      "name": "Sub-Store",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/Sub-Store.png"
+    },
+    {
+      "name": "TAG",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/TAG.png"
+    },
+    {
+      "name": "TKV",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/TKV.png"
+    },
+    {
+      "name": "UCSS",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/UCSS.png"
+    },
+    {
+      "name": "YTOO",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/Color/YTOO.png"
+    },
+    {
+      "name": "ACA",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/ACA.png"
+    },
+    {
+      "name": "Aladdin",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Aladdin.png"
+    },
+    {
+      "name": "AMY",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/AMY.png"
+    },
+    {
+      "name": "ARK",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/ARK.png"
+    },
+    {
+      "name": "ASH",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/ASH.PNG"
+    },
+    {
+      "name": "BaiYueGuang",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/BaiYueGuang.png"
+    },
+    {
+      "name": "BaJie",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/BaJie.png"
+    },
+    {
+      "name": "BigBus",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/BigBus.png"
+    },
+    {
+      "name": "Bitz",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Bitz.png"
+    },
+    {
+      "name": "Bocchi",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Bocchi.png"
+    },
+    {
+      "name": "Catnet",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Catnet.png"
+    },
+    {
+      "name": "CiYuan",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/CiYuan.png"
+    },
+    {
+      "name": "Clash",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Clash.png"
+    },
+    {
+      "name": "ClashMeta",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/ClashMeta.png"
+    },
+    {
+      "name": "CNIX",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/CNIX.png"
+    },
+    {
+      "name": "Coffee",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Coffee.png"
+    },
+    {
+      "name": "Coo",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Coo.png"
+    },
+    {
+      "name": "CreamData",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/CreamData.png"
+    },
+    {
+      "name": "CTC",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/CTC.png"
+    },
+    {
+      "name": "DanTa",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/DanTa.png"
+    },
+    {
+      "name": "Dler",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Dler.png"
+    },
+    {
+      "name": "Dog",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Dog.png"
+    },
+    {
+      "name": "ESNC",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/ESNC.png"
+    },
+    {
+      "name": "Facmata",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Facmata.png"
+    },
+    {
+      "name": "Film",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Film.png"
+    },
+    {
+      "name": "Flower",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Flower.png"
+    },
+    {
+      "name": "FlyingBird",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/FlyingBird.png"
+    },
+    {
+      "name": "Godetia",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Godetia.png"
+    },
+    {
+      "name": "IMM",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/IMM.png"
+    },
+    {
+      "name": "JAS.AI",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/JAS.AI.png"
+    },
+    {
+      "name": "JiJi",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/JiJi.png"
+    },
+    {
+      "name": "Kuromis",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Kuromis.png"
+    },
+    {
+      "name": "Lend",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Lend.png"
+    },
+    {
+      "name": "Linkeless",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Linkeless.png"
+    },
+    {
+      "name": "Loon",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Loon.png"
+    },
+    {
+      "name": "Maying",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Maying.png"
+    },
+    {
+      "name": "MESL",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/MESL.png"
+    },
+    {
+      "name": "Naiko",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Naiko.png"
+    },
+    {
+      "name": "Nerwo",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Nerwo.png"
+    },
+    {
+      "name": "Nexitally",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Nexitally.png"
+    },
+    {
+      "name": "NieR",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/NieR.png"
+    },
+    {
+      "name": "OUO",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/OUO.png"
+    },
+    {
+      "name": "PaoFu",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/PaoFu.png"
+    },
+    {
+      "name": "QuantumultX",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/QuantumultX.png"
+    },
+    {
+      "name": "Recmata",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Recmata.png"
+    },
+    {
+      "name": "RenZhe",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/RenZhe.png"
+    },
+    {
+      "name": "S",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/S.png"
+    },
+    {
+      "name": "SeSe",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/SeSe.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Shadowrocket.png"
+    },
+    {
+      "name": "ShouHou",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/ShouHou.png"
+    },
+    {
+      "name": "SiFangCai",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/SiFangCai.png"
+    },
+    {
+      "name": "Smart",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Smart.png"
+    },
+    {
+      "name": "Stash",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Stash.png"
+    },
+    {
+      "name": "SuanNai",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/SuanNai.png"
+    },
+    {
+      "name": "Surfboard",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Surfboard.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Surge.png"
+    },
+    {
+      "name": "SWIFT",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/SWIFT.png"
+    },
+    {
+      "name": "SYN",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/SYN.png"
+    },
+    {
+      "name": "TAG",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/TAG.png"
+    },
+    {
+      "name": "Texon-EY",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Texon-EY.png"
+    },
+    {
+      "name": "Texon-KL",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Texon-KL.png"
+    },
+    {
+      "name": "Titan",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Titan.png"
+    },
+    {
+      "name": "TKV",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/TKV.png"
+    },
+    {
+      "name": "TKV_X",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/TKV_X.png"
+    },
+    {
+      "name": "To2",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/To2.png"
+    },
+    {
+      "name": "Tsunami",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Tsunami.png"
+    },
+    {
+      "name": "tvOS",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/tvOS.png"
+    },
+    {
+      "name": "UCSS",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/UCSS.png"
+    },
+    {
+      "name": "Uni",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Uni.png"
+    },
+    {
+      "name": "V2Ray",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/V2Ray.png"
+    },
+    {
+      "name": "V2Tun",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/V2Tun.png"
+    },
+    {
+      "name": "WestData",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/WestData.png"
+    },
+    {
+      "name": "Windows",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Windows.png"
+    },
+    {
+      "name": "XianYu",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/XianYu.png"
+    },
+    {
+      "name": "XLM",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/XLM.png"
+    },
+    {
+      "name": "Yep",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/Yep.png"
+    },
+    {
+      "name": "YTOO",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/icons/YTOO.png"
+    },
+    {
+      "name": "ASH",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/ASH.PNG"
+    },
+    {
+      "name": "CTC",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/CTC.png"
+    },
+    {
+      "name": "CTC_Classic",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/CTC_Classic.png"
+    },
+    {
+      "name": "Flower",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/Flower.png"
+    },
+    {
+      "name": "Imm",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/Imm.png"
+    },
+    {
+      "name": "Imm_Classic",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/Imm_Classic.png"
+    },
+    {
+      "name": "Kuromis",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/Kuromis.png"
+    },
+    {
+      "name": "Kuromis_Classic",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/Kuromis_Classic.png"
+    },
+    {
+      "name": "MESL",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/MESL.png"
+    },
+    {
+      "name": "MESL_Classic",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/MESL_Classic.png"
+    },
+    {
+      "name": "Nexitally",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/Nexitally.png"
+    },
+    {
+      "name": "Nexitally_Classic",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/Nexitally_Classic.png"
+    },
+    {
+      "name": "YTOO",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Sub-Store/YTOO.png"
+    },
+    {
+      "name": "Disney",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Surge/Disney.png"
+    },
+    {
+      "name": "PrimeVideo",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Surge/PrimeVideo.png"
+    },
+    {
+      "name": "Speedtest",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Surge/Speedtest.png"
+    },
+    {
+      "name": "test",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Surge/test.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://cdn.jsdelivr.net/gh/cc63/ICON@main/PNG/Surge/TikTok.png"
+    }
+  ]
+}

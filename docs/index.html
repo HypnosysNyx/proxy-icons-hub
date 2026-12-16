@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>proxy-icons-hub · 代理图标画廊</title>
+<meta name="description" content="聚合 12 个上游代理图标库：搜索、筛选、复制直链、勾选打包下载、全量与分库 ZIP 下载。">
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f6fb;
+    --bg-grad: linear-gradient(135deg, #eef2ff 0%, #f4f6fb 45%, #ecfeff 100%);
+    --card: rgba(255, 255, 255, 0.82);
+    --card-solid: #ffffff;
+    --text: #17203a;
+    --muted: #5b6b8c;
+    --border: rgba(23, 32, 58, 0.12);
+    --accent: #4f46e5;
+    --accent-2: #0891b2;
+    --accent-text: #ffffff;
+    --chip: rgba(79, 70, 229, 0.08);
+    --shadow: 0 10px 30px rgba(23, 32, 58, 0.10);
+    --checker: repeating-conic-gradient(rgba(23,32,58,.07) 0% 25%, transparent 0% 50%) 0 0 / 16px 16px;
+  }
+  html[data-theme="dark"] {
+    --bg: #0b1020;
+    --bg-grad: linear-gradient(135deg, #111936 0%, #0b1020 50%, #06202b 100%);
+    --card: rgba(20, 27, 51, 0.78);
+    --card-solid: #141b33;
+    --text: #e8edff;
+    --muted: #9aa8cc;
+    --border: rgba(232, 237, 255, 0.14);
+    --accent: #818cf8;
+    --accent-2: #22d3ee;
+    --accent-text: #0b1020;
+    --chip: rgba(129, 140, 248, 0.14);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    --checker: repeating-conic-gradient(rgba(232,237,255,.08) 0% 25%, transparent 0% 50%) 0 0 / 16px 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg-grad);
+    background-attachment: fixed;
+    color: var(--text);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 20px 16px 64px; }
+  header.hero {
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end;
+    justify-content: space-between; margin: 8px 0 18px;
+  }
+  .hero h1 { margin: 0; font-size: clamp(26px, 4.5vw, 40px); letter-spacing: .2px; }
+  .hero h1 .grad {
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero p { margin: 6px 0 0; color: var(--muted); max-width: 720px; line-height: 1.55; }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 16px; }
+  .quick-grid {
+    display: grid; gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .quick-card {
+    border: 1px solid var(--border); border-radius: 14px; padding: 14px;
+    background: var(--card-solid); display: flex; flex-direction: column; gap: 8px;
+  }
+  .quick-card h3 { margin: 0; font-size: 15px; }
+  .quick-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; flex: 1; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button, .btn {
+    appearance: none; border: 1px solid var(--border); cursor: pointer;
+    background: var(--card-solid); color: var(--text);
+    border-radius: 10px; padding: 8px 14px; font-size: 14px; line-height: 1.2;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    transition: transform .08s ease, border-color .15s ease, background .15s ease;
+  }
+  button:hover, .btn:hover { border-color: var(--accent); }
+  button:active, .btn:active { transform: translateY(1px); }
+  button.primary, .btn.primary {
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    color: var(--accent-text); border-color: transparent; font-weight: 600;
+  }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  button.active { background: var(--accent); color: var(--accent-text); border-color: transparent; }
+  input[type="text"], input[type="search"], select {
+    border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px;
+    background: var(--card-solid); color: var(--text); font-size: 14px; min-width: 0;
+  }
+  input[type="search"] { flex: 1 1 240px; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+  .warn { color: #d97706; }
+  html[data-theme="dark"] .warn { color: #fbbf24; }
+  .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    font-size: 12.5px; padding: 4px 10px; border-radius: 999px;
+    background: var(--chip); border: 1px solid var(--border);
+    color: var(--text); text-decoration: none; cursor: pointer;
+  }
+  .tag:hover { border-color: var(--accent); }
+  .toolbar { display: flex; flex-direction: column; gap: 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--card-solid); color: var(--text);
+  }
+  .chip .count { color: var(--muted); font-size: 12px; margin-left: 4px; }
+  .chip.active { background: var(--accent); color: var(--accent-text); border-color: transparent; }
+  .chip.active .count { color: inherit; opacity: .85; }
+  .stats { color: var(--muted); font-size: 13px; }
+  .grid {
+    display: grid; gap: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  }
+  .icon-card {
+    position: relative; border: 1px solid var(--border); border-radius: 14px;
+    background: var(--card-solid); padding: 12px 10px 10px; cursor: pointer;
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    transition: border-color .15s ease, transform .08s ease;
+  }
+  .icon-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .icon-card.selected { border-color: var(--accent); outline: 2px solid var(--chip); }
+  .icon-card .thumb {
+    width: 72px; height: 72px; border-radius: 12px; background: var(--checker);
+    display: flex; align-items: center; justify-content: center; overflow: hidden;
+  }
+  .icon-card img { max-width: 64px; max-height: 64px; object-fit: contain; }
+  .icon-card .img-fallback {
+    font-size: 11px; color: var(--muted); text-align: center; padding: 4px; line-height: 1.4;
+  }
+  .icon-card .name {
+    font-size: 12.5px; font-weight: 600; text-align: center; word-break: break-all;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .icon-card .path {
+    font-size: 11px; color: var(--muted); text-align: center; word-break: break-all;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .badge {
+    position: absolute; top: 8px; right: 8px; font-size: 10.5px; padding: 2px 7px;
+    border-radius: 999px; background: var(--chip); border: 1px solid var(--border);
+    color: var(--muted); max-width: 78px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .pick {
+    position: absolute; top: 8px; left: 8px; width: 18px; height: 18px;
+    accent-color: var(--accent); cursor: pointer;
+  }
+  .sentinel { height: 8px; }
+  .load-more-row { display: flex; justify-content: center; padding: 18px 0 4px; }
+  .progress-wrap { display: none; margin-top: 10px; }
+  .progress-wrap.show { display: block; }
+  .progress-track {
+    height: 10px; border-radius: 999px; background: var(--chip);
+    border: 1px solid var(--border); overflow: hidden;
+  }
+  .progress-bar {
+    height: 100%; width: 0%; border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    transition: width .15s ease;
+  }
+  .toast {
+    position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 16px);
+    background: var(--card-solid); color: var(--text); border: 1px solid var(--border);
+    box-shadow: var(--shadow); border-radius: 12px; padding: 10px 18px; font-size: 14px;
+    opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease;
+    z-index: 50; max-width: min(92vw, 560px); text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 16px; line-height: 1.7; }
+  footer { color: var(--muted); font-size: 12.5px; text-align: center; line-height: 1.7; padding-top: 8px; }
+  @media (max-width: 560px) {
+    .grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+    .icon-card .thumb { width: 60px; height: 60px; }
+    .icon-card img { max-width: 52px; max-height: 52px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <h1><span class="grad">proxy-icons-hub</span> 图标画廊</h1>
+      <p>聚合 12 个上游代理图标库，一处搜索、复制直链、勾选打包下载；也可订阅
+        gallery 图标集、下载全量 / 分库 ZIP，或接入 Clash 覆写与 Sub-Store 脚本。</p>
+      <p class="stats" id="metaStats">正在加载索引…</p>
+    </div>
+    <button id="themeToggle" type="button" title="切换亮 / 暗主题">🌓 主题</button>
+  </header>
+
+  <section class="panel" aria-label="快捷入口">
+    <h2>快捷入口</h2>
+    <div class="quick-grid">
+      <div class="quick-card">
+        <h3>📦 全量 / 分库 ZIP</h3>
+        <p>从本仓库固定 Release（tag <code>latest</code>）下载全部图标或单个上游库的 ZIP，
+          内部路径为 <code>&lt;库 id&gt;/&lt;相对路径&gt;</code>。</p>
+        <div class="row">
+          <label class="hint" for="repoInput">仓库</label>
+          <input type="text" id="repoInput" placeholder="owner/repo" size="22" autocomplete="off">
+        </div>
+        <p class="hint warn" id="repoHint" hidden></p>
+        <div class="row">
+          <a class="btn primary" id="allZipLink" href="#" target="_blank" rel="noopener">下载全量 ZIP</a>
+          <button type="button" id="copyAllZip">复制下载链接</button>
+        </div>
+        <div class="tag-list" id="sourceZipTags" aria-label="分库 ZIP 快速下载"></div>
+      </div>
+
+      <div class="quick-card">
+        <h3>🖼️ 图标集订阅</h3>
+        <p>Quantumult X / Loon / Stash 可直接订阅 <code>gallery/all.json</code>（jsDelivr）
+          或 <code>gallery/all-raw.json</code>（GitHub Raw）；分库订阅把 <code>all</code> 换成库 id。</p>
+        <div class="row">
+          <button type="button" id="copyGallery">复制 gallery/all.json</button>
+          <button type="button" id="copyGalleryRaw">复制 gallery/all-raw.json</button>
+        </div>
+        <p class="hint">链接基于当前页面 URL 推算。若 GitHub Pages 以 <code>docs/</code> 为发布根，
+          <code>gallery/</code> 与 <code>clients/</code> 不在站内，请改用仓库的 jsDelivr / Raw 链接（见 README）。</p>
+      </div>
+
+      <div class="quick-card">
+        <h3>🧩 客户端脚本</h3>
+        <p>Clash Verge Rev / Mihomo / FlClash 全局覆写自动给策略组配图标；
+          Sub-Store 脚本操作符按地区给节点补图标。</p>
+        <div class="row">
+          <button type="button" id="copyClash">复制 clash-override.js</button>
+          <button type="button" id="copySubstore">复制 substore-icons.js</button>
+        </div>
+        <p class="hint" id="jszipHint" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel toolbar" aria-label="筛选与操作">
+    <div class="row">
+      <input type="search" id="searchInput" placeholder="搜索图标名 / 路径 / 分类，如 hong、netflix、Color…" autocomplete="off">
+      <button type="button" id="modeJsdelivr" class="active">jsDelivr CDN</button>
+      <button type="button" id="modeRaw">GitHub Raw</button>
+    </div>
+    <div class="chips" id="sourceChips" aria-label="来源库筛选"></div>
+    <div class="row">
+      <button type="button" id="selectVisible">全选当前可见</button>
+      <button type="button" id="clearSelected">清空已选</button>
+      <button type="button" id="downloadSelected" class="primary" disabled>打包下载所选 (0)</button>
+      <span class="stats" id="filterStats"></span>
+    </div>
+    <div class="progress-wrap" id="progressWrap">
+      <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+      <p class="hint" id="progressText"></p>
+    </div>
+  </section>
+
+  <main>
+    <div class="grid" id="iconGrid"></div>
+    <div class="empty" id="emptyState" hidden></div>
+    <div class="sentinel" id="sentinel"></div>
+    <div class="load-more-row">
+      <button type="button" id="loadMore" hidden>加载更多</button>
+    </div>
+  </main>
+
+  <footer>
+    图标版权归各上游仓库作者所有，本站仅做索引与直链聚合。点击卡片复制当前链路（jsDelivr / Raw）直链，勾选后可打包下载。
+  </footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+
+/* =====================================================================
+ * proxy-icons-hub 网页画廊（单文件，无构建步骤）
+ *
+ * 数据：同目录 ./data.json，由 scripts/build.py 生成，结构：
+ *   { generated_at, total,
+ *     sources: [{ id, name, repo, branch, description, count }],
+ *     icons:   [{ n: 图标名, s: 来源库 id, p: 仓库内相对路径, c: 父目录 }] }
+ * 图标直链在前端按来源库的 repo/branch 现场拼装 jsDelivr / Raw 两种链路。
+ *
+ * 部署路径推算（gallery/ 与 clients/ 链接）：
+ *   - GitHub Pages 以仓库根为发布根时，本页位于 /<repo>/docs/index.html，
+ *     gallery 与 clients 在仓库根下，故相对本页为 ../gallery、../clients。
+ *   - Pages 以 docs/ 为发布根时，本页位于 /<repo>/index.html，
+ *     gallery 与 clients 不在站内，相对推算会指向站内同名路径并 404；
+ *     此时应改用仓库的 jsDelivr / Raw 链接（README 中有说明），
+ *     页面快捷卡下方亦有提示文案。
+ *   本页的启发式：URL 路径包含 /docs/ 段时按前者推算（../），
+ *   否则按当前目录推算（./）。
+ * ===================================================================== */
+
+var PAGE_SIZE = 120;
+var DOWNLOAD_CONCURRENCY = 7;
+
+var state = {
+  sources: [],
+  sourceById: {},
+  icons: [],
+  filtered: [],
+  rendered: 0,
+  query: "",
+  sourceId: "all",
+  mode: "jsdelivr", // "jsdelivr" | "raw"
+  selected: new Map(), // key: "<sourceId>|<relPath>" -> icon
+  downloading: false
+};
+
+var els = {};
+[
+  "metaStats", "themeToggle", "repoInput", "repoHint", "allZipLink", "copyAllZip",
+  "sourceZipTags", "copyGallery", "copyGalleryRaw", "copyClash", "copySubstore",
+  "jszipHint", "searchInput", "modeJsdelivr", "modeRaw", "sourceChips",
+  "selectVisible", "clearSelected", "downloadSelected", "filterStats",
+  "progressWrap", "progressBar", "progressText", "iconGrid", "emptyState",
+  "sentinel", "loadMore", "toast"
+].forEach(function (id) { els[id] = document.getElementById(id); });
+
+/* ---------------- 主题 ---------------- */
+(function initTheme() {
+  var saved = null;
+  try { saved = window.localStorage.getItem("proxy-icons-hub-theme"); } catch (e) { saved = null; }
+  if (saved === "dark" || saved === "light") {
+    document.documentElement.setAttribute("data-theme", saved);
+  } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+    document.documentElement.setAttribute("data-theme", "dark");
+  } else {
+    document.documentElement.setAttribute("data-theme", "light");
+  }
+  els.themeToggle.addEventListener("click", function () {
+    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { window.localStorage.setItem("proxy-icons-hub-theme", next); } catch (e) { /* 忽略隐私模式写入失败 */ }
+  });
+})();
+
+/* ---------------- 工具 ---------------- */
+var toastTimer = null;
+function toast(message) {
+  els.toast.textContent = message;
+  els.toast.classList.add("show");
+  if (toastTimer) { window.clearTimeout(toastTimer); }
+  toastTimer = window.setTimeout(function () { els.toast.classList.remove("show"); }, 2400);
+}
+
+function escapeHtml(text) {
+  return String(text)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+function copyText(text, successMessage) {
+  function done() { toast(successMessage || "已复制到剪贴板"); }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); }
+    catch (e) { toast("复制失败，请手动复制：" + text); }
+    document.body.removeChild(ta);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, fallback);
+  } else {
+    fallback();
+  }
+}
+
+function debounce(fn, wait) {
+  var timer = null;
+  return function () {
+    var args = arguments;
+    var self = this;
+    if (timer) { window.clearTimeout(timer); }
+    timer = window.setTimeout(function () { fn.apply(self, args); }, wait);
+  };
+}
+
+function encodePath(relPath) {
+  return relPath.split("/").map(encodeURIComponent).join("/");
+}
+
+function iconUrl(icon, mode) {
+  var source = state.sourceById[icon.s];
+  if (!source) { return ""; }
+  if (mode === "raw") {
+    return "https://raw.githubusercontent.com/" + source.repo + "/" + source.branch + "/" + encodePath(icon.p);
+  }
+  return "https://cdn.jsdelivr.net/gh/" + source.repo + "@" + source.branch + "/" + encodePath(icon.p);
+}
+
+function iconKey(icon) { return icon.s + "|" + icon.p; }
+
+/* ---------------- 仓库 / Release 链接推算 ---------------- */
+function inferOwnerRepo() {
+  // GitHub Pages 域名形如 <owner>.github.io，路径首段通常为仓库名；
+  // 若为用户主页仓库则路径首段可能是 docs 等目录，此时仓库名为 <owner>.github.io。
+  var host = window.location.hostname || "";
+  var match = host.match(/^([^.]+)\.github\.io$/i);
+  if (!match) { return null; }
+  var owner = match[1];
+  var segments = window.location.pathname.split("/").filter(Boolean);
+  var repo = segments.length > 0 && segments[0] !== "docs" ? segments[0] : owner + ".github.io";
+  return { owner: owner, repo: repo };
+}
+
+function currentOwnerRepo() {
+  var value = (els.repoInput.value || "").trim().replace(/^https?:\/\/github\.com\//i, "").replace(/\/+$/, "");
+  var parts = value.split("/");
+  if (parts.length === 2 && parts[0] && parts[1]) {
+    return { owner: parts[0], repo: parts[1] };
+  }
+  return null;
+}
+
+function releaseDownloadUrl(filename) {
+  var or = currentOwnerRepo();
+  if (!or) { return null; }
+  return "https://github.com/" + or.owner + "/" + or.repo + "/releases/latest/download/" + filename;
+}
+
+function repoRelativeUrl(relFromRepoRoot, preferRaw) {
+  var or = currentOwnerRepo();
+  if (or) {
+    if (preferRaw) {
+      return "https://raw.githubusercontent.com/" + or.owner + "/" + or.repo + "/main/" + relFromRepoRoot;
+    }
+    return "https://cdn.jsdelivr.net/gh/" + or.owner + "/" + or.repo + "@main/" + relFromRepoRoot;
+  }
+  var pathname = window.location.pathname;
+  var inDocs = /\/docs(\/|$)/.test(pathname);
+  var base = inDocs ? "../" : "./";
+  return new URL(base + relFromRepoRoot, window.location.href).href;
+}
+
+function refreshQuickLinks() {
+  var inferred = inferOwnerRepo();
+  var or = currentOwnerRepo();
+  var allZip = releaseDownloadUrl("all-icons.zip");
+  if (allZip) {
+    els.allZipLink.href = allZip;
+    els.allZipLink.removeAttribute("aria-disabled");
+  } else {
+    els.allZipLink.href = "#";
+  }
+  if (!inferred) {
+    els.repoHint.hidden = false;
+    els.repoHint.textContent = "当前不是 github.io 域名，无法自动推算仓库；请在上方输入你的 <owner>/<repo> 后再下载 ZIP。";
+  } else if (!or) {
+    els.repoHint.hidden = false;
+    els.repoHint.textContent = "仓库格式应为 <owner>/<repo>，例如 " + inferred.owner + "/" + inferred.repo + "。";
+  } else {
+    els.repoHint.hidden = true;
+    els.repoHint.textContent = "";
+  }
+  // 分库 ZIP 标签
+  els.sourceZipTags.innerHTML = "";
+  state.sources.forEach(function (source) {
+    var a = document.createElement("a");
+    a.className = "tag";
+    a.textContent = source.id + " (" + source.count + ")";
+    a.title = source.name + " · " + source.description;
+    var url = releaseDownloadUrl("icons-" + source.id + ".zip");
+    a.href = url || "#";
+    a.target = "_blank";
+    a.rel = "noopener";
+    if (!url) {
+      a.addEventListener("click", function (event) {
+        event.preventDefault();
+        toast("请先在上方填入 <owner>/<repo> 再下载分库 ZIP");
+      });
+    }
+    els.sourceZipTags.appendChild(a);
+  });
+}
+
+/* ---------------- 筛选与渲染 ---------------- */
+function buildSourceChips() {
+  els.sourceChips.innerHTML = "";
+  var total = state.icons.length;
+  var allChip = document.createElement("button");
+  allChip.type = "button";
+  allChip.className = "chip" + (state.sourceId === "all" ? " active" : "");
+  allChip.innerHTML = "全部来源<span class=\"count\">" + total + "</span>";
+  allChip.addEventListener("click", function () { setSourceFilter("all"); });
+  els.sourceChips.appendChild(allChip);
+  state.sources.forEach(function (source) {
+    var chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "chip" + (state.sourceId === source.id ? " active" : "");
+    chip.title = source.repo + "@" + source.branch + " · " + source.description;
+    chip.innerHTML = escapeHtml(source.id) + "<span class=\"count\">" + source.count + "</span>";
+    chip.addEventListener("click", function () { setSourceFilter(source.id); });
+    els.sourceChips.appendChild(chip);
+  });
+}
+
+function setSourceFilter(sourceId) {
+  state.sourceId = sourceId;
+  buildSourceChips();
+  applyFilter();
+}
+
+function applyFilter() {
+  var tokens = state.query.toLowerCase().split(/\s+/).filter(Boolean);
+  state.filtered = state.icons.filter(function (icon) {
+    if (state.sourceId !== "all" && icon.s !== state.sourceId) { return false; }
+    if (tokens.length === 0) { return true; }
+    var source = state.sourceById[icon.s];
+    var haystack = (icon.n + " " + icon.p + " " + icon.c + " " + icon.s + " " +
+      (source ? source.name : "")).toLowerCase();
+    return tokens.every(function (token) { return haystack.indexOf(token) !== -1; });
+  });
+  state.rendered = 0;
+  els.iconGrid.innerHTML = "";
+  renderNextBatch();
+  updateStats();
+}
+
+function updateStats() {
+  els.filterStats.textContent =
+    "当前筛选 " + state.filtered.length + " 个 · 已渲染 " + state.rendered +
+    " 个 · 已选 " + state.selected.size + " 个";
+  els.downloadSelected.textContent = "打包下载所选 (" + state.selected.size + ")";
+  els.downloadSelected.disabled = state.selected.size === 0 || state.downloading;
+  els.loadMore.hidden = state.rendered >= state.filtered.length;
+  if (state.filtered.length === 0) {
+    els.emptyState.hidden = false;
+    els.emptyState.textContent = "没有符合当前筛选条件的图标，换个关键词或来源试试。";
+  } else {
+    els.emptyState.hidden = true;
+  }
+}
+
+function renderNextBatch() {
+  var start = state.rendered;
+  var end = Math.min(start + PAGE_SIZE, state.filtered.length);
+  if (start >= end) { updateStats(); return; }
+  var fragment = document.createDocumentFragment();
+  for (var i = start; i < end; i++) {
+    fragment.appendChild(buildCard(state.filtered[i]));
+  }
+  els.iconGrid.appendChild(fragment);
+  state.rendered = end;
+  updateStats();
+}
+
+function buildCard(icon) {
+  var card = document.createElement("article");
+  card.className = "icon-card" + (state.selected.has(iconKey(icon)) ? " selected" : "");
+  card.title = icon.p + "（点击复制直链）";
+
+  var checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
+  checkbox.className = "pick";
+  checkbox.checked = state.selected.has(iconKey(icon));
+  checkbox.setAttribute("aria-label", "选择 " + icon.n);
+  checkbox.addEventListener("click", function (event) { event.stopPropagation(); });
+  checkbox.addEventListener("change", function () {
+    if (checkbox.checked) { state.selected.set(iconKey(icon), icon); }
+    else { state.selected.delete(iconKey(icon)); }
+    card.classList.toggle("selected", checkbox.checked);
+    updateStats();
+  });
+  card.appendChild(checkbox);
+
+  var badge = document.createElement("span");
+  badge.className = "badge";
+  badge.textContent = icon.s;
+  badge.title = "来源库：" + icon.s;
+  card.appendChild(badge);
+
+  var thumb = document.createElement("div");
+  thumb.className = "thumb";
+  var img = document.createElement("img");
+  img.loading = "lazy";
+  img.alt = icon.n;
+  img.src = iconUrl(icon, state.mode);
+  img.addEventListener("error", function () {
+    // 当前链路加载失败时先尝试备选链路一次，仍失败则显示占位文案。
+    if (!img.dataset.retried) {
+      img.dataset.retried = "1";
+      img.src = iconUrl(icon, state.mode === "jsdelivr" ? "raw" : "jsdelivr");
+    } else {
+      thumb.innerHTML = "<span class=\"img-fallback\">图片加载失败<br>点击复制直链</span>";
+    }
+  });
+  thumb.appendChild(img);
+  card.appendChild(thumb);
+
+  var name = document.createElement("div");
+  name.className = "name";
+  name.textContent = icon.n;
+  card.appendChild(name);
+
+  var path = document.createElement("div");
+  path.className = "path";
+  path.textContent = icon.p;
+  card.appendChild(path);
+
+  card.addEventListener("click", function () {
+    copyText(iconUrl(icon, state.mode), "已复制直链：" + icon.n);
+  });
+  return card;
+}
+
+/* ---------------- 选择与打包下载 ---------------- */
+function refreshRenderedCheckboxes() {
+  // 全选 / 清空后同步已渲染卡片的勾选状态（未渲染部分以 state.selected 为准）。
+  var cards = els.iconGrid.children;
+  for (var i = 0; i < cards.length && i < state.rendered; i++) {
+    var icon = state.filtered[i];
+    var checkbox = cards[i].querySelector(".pick");
+    if (checkbox && icon) {
+      checkbox.checked = state.selected.has(iconKey(icon));
+      cards[i].classList.toggle("selected", checkbox.checked);
+    }
+  }
+}
+
+function fetchIconBlob(icon) {
+  var primary = iconUrl(icon, state.mode);
+  var alternate = iconUrl(icon, state.mode === "jsdelivr" ? "raw" : "jsdelivr");
+  function attempt(url) {
+    return fetch(url).then(function (resp) {
+      if (!resp.ok) { throw new Error("HTTP " + resp.status); }
+      return resp.blob();
+    });
+  }
+  return attempt(primary).catch(function () { return attempt(alternate); });
+}
+
+var MAX_BROWSER_ZIP_COUNT = 300;
+
+function downloadSelected() {
+  if (state.downloading) { return; }
+  var icons = Array.from(state.selected.values());
+  if (icons.length === 0) { toast("请先勾选要下载的图标"); return; }
+  if (icons.length > MAX_BROWSER_ZIP_COUNT) {
+    toast("单次网页打包上限为 " + MAX_BROWSER_ZIP_COUNT + " 个（当前已选 " + icons.length + " 个），如需全量请直接点击顶部下载全量或分库 ZIP");
+    return;
+  }
+  if (typeof JSZip === "undefined") {
+    toast("JSZip 未加载成功，无法打包下载；可点击卡片逐个复制直链下载");
+    return;
+  }
+  state.downloading = true;
+  updateStats();
+  els.progressWrap.classList.add("show");
+  els.progressBar.style.width = "0%";
+  els.progressText.textContent = "准备下载 " + icons.length + " 个图标…";
+
+  var zip = new JSZip();
+  var done = 0;
+  var failed = [];
+  var cursor = 0;
+
+  function reportProgress() {
+    var pct = icons.length === 0 ? 100 : Math.round((done / icons.length) * 100);
+    els.progressBar.style.width = pct + "%";
+    els.progressText.textContent =
+      "已处理 " + done + " / " + icons.length + "（" + pct + "%）" +
+      (failed.length ? "，失败 " + failed.length + " 个" : "");
+  }
+
+  function worker() {
+    if (cursor >= icons.length) { return Promise.resolve(); }
+    var icon = icons[cursor];
+    cursor += 1;
+    return fetchIconBlob(icon)
+      .then(function (blob) { zip.file(icon.s + "/" + icon.p, blob); })
+      .catch(function () { failed.push(icon.s + "/" + icon.p); })
+      .then(function () {
+        done += 1;
+        reportProgress();
+        return worker();
+      });
+  }
+
+  var workers = [];
+  var poolSize = Math.min(DOWNLOAD_CONCURRENCY, icons.length);
+  for (var i = 0; i < poolSize; i++) { workers.push(worker()); }
+
+  Promise.all(workers)
+    .then(function () {
+      if (done - failed.length === 0) {
+        throw new Error("所选图标全部下载失败，请检查网络或切换链路后重试");
+      }
+      els.progressText.textContent = "正在生成 ZIP…";
+      return zip.generateAsync({ type: "blob", compression: "DEFLATED" });
+    })
+    .then(function (blob) {
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = "proxy-icons-selected.zip";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      window.setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+      els.progressText.textContent =
+        "打包完成：成功 " + (icons.length - failed.length) + " 个" +
+        (failed.length ? "，失败 " + failed.length + " 个（" + failed.slice(0, 3).join("、") +
+          (failed.length > 3 ? " 等" : "") + "）" : "");
+      toast("已开始下载 proxy-icons-selected.zip");
+    })
+    .catch(function (err) {
+      els.progressText.textContent = "打包失败：" + (err && err.message ? err.message : err);
+      toast("打包下载失败，详情见进度提示");
+    })
+    .then(function () {
+      state.downloading = false;
+      updateStats();
+    });
+}
+
+/* ---------------- 事件绑定 ---------------- */
+els.searchInput.addEventListener("input", debounce(function () {
+  state.query = els.searchInput.value.trim();
+  applyFilter();
+}, 180));
+
+function setMode(mode) {
+  if (state.mode === mode) { return; }
+  state.mode = mode;
+  els.modeJsdelivr.classList.toggle("active", mode === "jsdelivr");
+  els.modeRaw.classList.toggle("active", mode === "raw");
+  // 重新渲染已加载批次，使图片与复制直链切换到新链路
+  var keepRendered = state.rendered;
+  state.rendered = 0;
+  els.iconGrid.innerHTML = "";
+  while (state.rendered < keepRendered && state.rendered < state.filtered.length) {
+    renderNextBatch();
+  }
+  updateStats();
+  toast(mode === "jsdelivr" ? "已切换到 jsDelivr CDN 链路" : "已切换到 GitHub Raw 链路");
+}
+els.modeJsdelivr.addEventListener("click", function () { setMode("jsdelivr"); });
+els.modeRaw.addEventListener("click", function () { setMode("raw"); });
+
+els.selectVisible.addEventListener("click", function () {
+  var limit = Math.min(state.filtered.length, MAX_BROWSER_ZIP_COUNT);
+  for (var i = 0; i < limit; i++) {
+    var icon = state.filtered[i];
+    state.selected.set(iconKey(icon), icon);
+  }
+  refreshRenderedCheckboxes();
+  updateStats();
+  if (state.filtered.length > MAX_BROWSER_ZIP_COUNT) {
+    toast("为防浏览器内存溢出，仅勾选前 " + MAX_BROWSER_ZIP_COUNT + " 个；更多请下载顶部全量/分库 ZIP");
+  } else {
+    toast("已全选当前筛选的 " + limit + " 个图标");
+  }
+});
+els.clearSelected.addEventListener("click", function () {
+  state.selected.clear();
+  refreshRenderedCheckboxes();
+  updateStats();
+});
+els.downloadSelected.addEventListener("click", downloadSelected);
+els.loadMore.addEventListener("click", renderNextBatch);
+
+if ("IntersectionObserver" in window) {
+  var observer = new IntersectionObserver(function (entries) {
+    if (entries.some(function (entry) { return entry.isIntersecting; })) {
+      renderNextBatch();
+    }
+  }, { rootMargin: "600px 0px" });
+  observer.observe(els.sentinel);
+}
+
+els.repoInput.addEventListener("input", debounce(refreshQuickLinks, 200));
+els.allZipLink.addEventListener("click", function (event) {
+  if (!currentOwnerRepo()) {
+    event.preventDefault();
+    toast("请先填入 <owner>/<repo> 再下载全量 ZIP");
+  }
+});
+els.copyAllZip.addEventListener("click", function () {
+  var url = releaseDownloadUrl("all-icons.zip");
+  if (!url) { toast("请先填入 <owner>/<repo>"); return; }
+  copyText(url, "已复制全量 ZIP 下载链接");
+});
+els.copyGallery.addEventListener("click", function () {
+  copyText(repoRelativeUrl("gallery/all.json", false), "已复制 gallery/all.json 订阅链接");
+});
+els.copyGalleryRaw.addEventListener("click", function () {
+  copyText(repoRelativeUrl("gallery/all-raw.json", true), "已复制 gallery/all-raw.json 订阅链接");
+});
+els.copyClash.addEventListener("click", function () {
+  copyText(repoRelativeUrl("clients/clash-override.js", false), "已复制 clients/clash-override.js 链接");
+});
+els.copySubstore.addEventListener("click", function () {
+  copyText(repoRelativeUrl("clients/substore-icons.js", false), "已复制 clients/substore-icons.js 链接");
+});
+
+/* ---------------- 初始化 ---------------- */
+(function init() {
+  var inferred = inferOwnerRepo();
+  if (inferred) {
+    els.repoInput.value = inferred.owner + "/" + inferred.repo;
+  }
+  if (typeof JSZip === "undefined") {
+    els.jszipHint.hidden = false;
+    els.jszipHint.className = "hint warn";
+    els.jszipHint.textContent =
+      "JSZip CDN 加载失败：勾选打包下载不可用，但仍可点击卡片复制单图直链，或下载全量 / 分库 ZIP。";
+  }
+  refreshQuickLinks();
+
+  fetch("./data.json")
+    .then(function (resp) {
+      if (!resp.ok) { throw new Error("HTTP " + resp.status); }
+      return resp.json();
+    })
+    .then(function (data) {
+      state.sources = data.sources || [];
+      state.icons = data.icons || [];
+      state.sourceById = {};
+      state.sources.forEach(function (source) { state.sourceById[source.id] = source; });
+      els.metaStats.textContent =
+        "共 " + (data.total != null ? data.total : state.icons.length) + " 个图标 · " +
+        state.sources.length + " 个上游库" +
+        (data.generated_at ? " · 索引生成于 " + data.generated_at : "");
+      buildSourceChips();
+      refreshQuickLinks();
+      applyFilter();
+    })
+    .catch(function (err) {
+      els.metaStats.textContent = "索引加载失败";
+      els.emptyState.hidden = false;
+      els.emptyState.innerHTML =
+        "无法读取 <code>./data.json</code>（" + escapeHtml(err && err.message ? err.message : err) + "）。<br>" +
+        "请先运行 <code>python3 scripts/build.py</code> 生成索引，并通过 HTTP 服务或 GitHub Pages 打开本页" +
+        "（直接以 file:// 打开时浏览器会拦截 fetch）。";
+    });
+})();
+</script>
+</body>
+</html>

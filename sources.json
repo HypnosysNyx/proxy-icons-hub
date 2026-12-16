@@ -1,0 +1,154 @@
+{
+    "sources": [
+        {
+            "branch": "master",
+            "description": "Quantumult X \u7ecf\u5178\u7b56\u7565\u56fe\u6807\u5e93 (Color/Dark/mini)",
+            "enabled": true,
+            "id": "qure",
+            "name": "Qure",
+            "paths": [
+                "IconSet"
+            ],
+            "repo": "Koolson/Qure"
+        },
+        {
+            "branch": "master",
+            "description": "Orz-3 \u6781\u7b80\u7b56\u7565\u7ec4\u56fe\u6807\u96c6 (Alpha/Color)",
+            "enabled": true,
+            "id": "orz3",
+            "name": "Orz-3 mini",
+            "paths": [
+                "Alpha",
+                "Color"
+            ],
+            "repo": "Orz-3/mini"
+        },
+        {
+            "branch": "main",
+            "description": "Stash \u98ce\u683c\u56fe\u6807\u4e0e\u767d\u5e95/\u5730\u6807\u96c6",
+            "enabled": true,
+            "id": "whatsinstash",
+            "name": "WHATSINStash",
+            "paths": [
+                "icon",
+                "iconset"
+            ],
+            "repo": "shindgewongxj/WHATSINStash"
+        },
+        {
+            "branch": "main",
+            "description": "QuanX/Loon/Emby/\u673a\u573a/\u56fd\u65d7/\u56fd\u4ea7\u53ca\u4ee3\u7406\u8f6f\u4ef6\u56fe\u6807",
+            "enabled": true,
+            "id": "quanx-icon-rule",
+            "name": "QuanX-icon-rule",
+            "paths": [
+                "icon"
+            ],
+            "repo": "lige47/QuanX-icon-rule"
+        },
+        {
+            "branch": "master",
+            "description": "\u624b\u7ed8\u98ce\u683c 108px PNG \u56fe\u6807\u96c6",
+            "enabled": true,
+            "id": "hand-painted",
+            "name": "Hand-Painted-icon",
+            "paths": [
+                "Rectangular",
+                "Rounded_Rectangle",
+                "Social_Media",
+                "Accommodation",
+                "Food-Delivery",
+                "Fitness",
+                "Universal",
+                "Google_Suite"
+            ],
+            "repo": "Semporia/Hand-Painted-icon"
+        },
+        {
+            "branch": "main",
+            "description": "Loon/Surge/QuanX \u5e94\u7528\u3001\u56fd\u65d7\u3001\u52a8\u6f2b\u4e0e\u673a\u573a\u56fe\u6807",
+            "enabled": true,
+            "id": "fmz200",
+            "name": "fmz200 wool_scripts",
+            "paths": [
+                "icons"
+            ],
+            "repo": "fmz200/wool_scripts"
+        },
+        {
+            "branch": "main",
+            "description": "\u9002\u7528\u4e8e Sub-Store / Surge \u7684\u7cbe\u7b80\u56fe\u6807\u5e93",
+            "enabled": true,
+            "id": "cc63",
+            "name": "cc63 ICON",
+            "paths": [
+                "icons",
+                "Color",
+                "PNG"
+            ],
+            "repo": "cc63/ICON"
+        },
+        {
+            "branch": "main",
+            "description": "Quantumult X \u4efb\u52a1\u3001\u7b56\u7565\u7ec4\u3001\u56fd\u5bb6\u4e0e\u673a\u573a\u56fe\u6807",
+            "enabled": true,
+            "id": "erdongchanyo",
+            "name": "erdongchanyo icon",
+            "paths": [
+                "Policy-Filter",
+                "taskicon",
+                "Policy-Country",
+                "Nav",
+                "Airport"
+            ],
+            "repo": "erdongchanyo/icon"
+        },
+        {
+            "branch": "master",
+            "description": "\u5e38\u7528\u5e94\u7528\u3001\u5361\u901a\u4e0e\u624b\u7ed8\u4ee3\u7406\u56fe\u6807\u5b58\u50a8\u5e93",
+            "enabled": true,
+            "id": "tugepaopao",
+            "name": "tugepaopao Image-Storage",
+            "paths": [
+                "icon",
+                "cartoon",
+                "hand-painted",
+                "country-flags"
+            ],
+            "repo": "tugepaopao/Image-Storage"
+        },
+        {
+            "branch": "master",
+            "description": "Surge/Stash/QuanX \u9ed1\u767d\u4e0e\u5f69\u8272\u7b56\u7565\u56fe\u5e93",
+            "enabled": true,
+            "id": "centralmatrix3",
+            "name": "Centralmatrix3 Scripts",
+            "paths": [
+                "Gallery"
+            ],
+            "repo": "Centralmatrix3/Scripts"
+        },
+        {
+            "branch": "master",
+            "description": "blackmatrix7 \u89c4\u5219\u5e93\u914d\u5957\u6210\u5957\u56fe\u6807 (mini/qure/color/dark/task)",
+            "enabled": true,
+            "id": "blackmatrix7",
+            "name": "blackmatrix7 ios_rule_script",
+            "paths": [
+                "icon"
+            ],
+            "repo": "blackmatrix7/ios_rule_script"
+        },
+        {
+            "branch": "main",
+            "description": "\u4e8c\u6b21\u5143/\u52a8\u6f2b\u4e3b\u9898\u7b56\u7565\u56fe\u6807\u96c6 (\u706b\u5f71/\u539f\u795e/\u5b9d\u53ef\u68a6/\u54c6\u5566A\u68a6\u7b49)",
+            "enabled": true,
+            "id": "toperlock",
+            "name": "Toperlock Quantumult",
+            "paths": [
+                "icon"
+            ],
+            "repo": "Toperlock/Quantumult"
+        }
+    ]
+}

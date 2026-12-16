@@ -1,0 +1,6 @@
+dist/
+*.zip
+__pycache__/
+.cache/
+*.bak.*
+.DS_Store
