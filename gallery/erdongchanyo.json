@@ -1,0 +1,594 @@
+{
+  "name": "erdongchanyo icon",
+  "description": "Quantumult X 任务、策略组、国家与机场图标",
+  "icons": [
+    {
+      "name": "baiyueguang",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Airport/baiyueguang.png"
+    },
+    {
+      "name": "EDC",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Airport/EDC.png"
+    },
+    {
+      "name": "Element",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Airport/Element.png"
+    },
+    {
+      "name": "huacloud",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Airport/huacloud.png"
+    },
+    {
+      "name": "Hxlm",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Airport/Hxlm.png"
+    },
+    {
+      "name": "Prpr",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Airport/Prpr.png"
+    },
+    {
+      "name": "Skicat",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Airport/Skicat.png"
+    },
+    {
+      "name": "Ssp",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Airport/Ssp.png"
+    },
+    {
+      "name": "byg",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/byg.jpg"
+    },
+    {
+      "name": "dedipath",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/dedipath.jpg"
+    },
+    {
+      "name": "edc",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/edc.png"
+    },
+    {
+      "name": "element",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/element.jpg"
+    },
+    {
+      "name": "frog",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/frog.jpg"
+    },
+    {
+      "name": "huacloud",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/huacloud.jpg"
+    },
+    {
+      "name": "ihezu",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/ihezu.jpg"
+    },
+    {
+      "name": "jwt",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/jwt.jpg"
+    },
+    {
+      "name": "kele",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/kele.jpg"
+    },
+    {
+      "name": "mtv",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/mtv.jpeg"
+    },
+    {
+      "name": "nex",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/nex.jpg"
+    },
+    {
+      "name": "nfpro",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/nfpro.jpeg"
+    },
+    {
+      "name": "nftwon",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/nftwon.jpeg"
+    },
+    {
+      "name": "nfxiaopu",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/nfxiaopu.jpeg"
+    },
+    {
+      "name": "OpenL",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/OpenL.jpg"
+    },
+    {
+      "name": "scrssr",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/scrssr.jpg"
+    },
+    {
+      "name": "tag",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/tag.jpg"
+    },
+    {
+      "name": "tencentcloud",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/tencentcloud.png"
+    },
+    {
+      "name": "xqcloud",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/xqcloud.jpg"
+    },
+    {
+      "name": "yukimo",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Nav/yukimo.jpg"
+    },
+    {
+      "name": "AR",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/AR.png"
+    },
+    {
+      "name": "AU",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/AU.png"
+    },
+    {
+      "name": "CA",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/CA.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/CN.png"
+    },
+    {
+      "name": "DE",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/DE.png"
+    },
+    {
+      "name": "FR",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/FR.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/HK.png"
+    },
+    {
+      "name": "HK02",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/HK02.png"
+    },
+    {
+      "name": "IN",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/IN.png"
+    },
+    {
+      "name": "IT",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/IT.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/JP.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/KR.png"
+    },
+    {
+      "name": "LU",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/LU.png"
+    },
+    {
+      "name": "MN",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/MN.png"
+    },
+    {
+      "name": "MY",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/MY.png"
+    },
+    {
+      "name": "PHI",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/PHI.png"
+    },
+    {
+      "name": "RU",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/RU.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/SG.png"
+    },
+    {
+      "name": "TH",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/TH.png"
+    },
+    {
+      "name": "TR",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/TR.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/TW.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/UK.png"
+    },
+    {
+      "name": "US",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Country/US.png"
+    },
+    {
+      "name": "AdBlock",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/AdBlock.png"
+    },
+    {
+      "name": "Aiqiyi",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Aiqiyi.png"
+    },
+    {
+      "name": "Amazon",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Amazon.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Apple.png"
+    },
+    {
+      "name": "AppleNews",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/AppleNews.png"
+    },
+    {
+      "name": "Auto",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Auto.png"
+    },
+    {
+      "name": "BGP",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/BGP.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Bilibili.png"
+    },
+    {
+      "name": "Clubhouse",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Clubhouse.png"
+    },
+    {
+      "name": "CMedia",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/CMedia.png"
+    },
+    {
+      "name": "DIA",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/DIA.png"
+    },
+    {
+      "name": "Direct",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Direct.png"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Disney%2B.png"
+    },
+    {
+      "name": "Emby",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Emby.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Final.png"
+    },
+    {
+      "name": "Final01",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Final01.png"
+    },
+    {
+      "name": "Game",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Game.png"
+    },
+    {
+      "name": "GMedia",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/GMedia.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Google.png"
+    },
+    {
+      "name": "HBO",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/HBO.png"
+    },
+    {
+      "name": "Hulu",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Hulu.png"
+    },
+    {
+      "name": "IEPL",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/IEPL.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Instagram.png"
+    },
+    {
+      "name": "IPLC",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/IPLC.png"
+    },
+    {
+      "name": "Line",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Line.png"
+    },
+    {
+      "name": "LoL",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/LoL.png"
+    },
+    {
+      "name": "Mainland",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Mainland.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Microsoft.png"
+    },
+    {
+      "name": "Netease",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Netease.png"
+    },
+    {
+      "name": "NeteaseUnblock",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/NeteaseUnblock.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Netflix.png"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/OpenAI.png"
+    },
+    {
+      "name": "Outside",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Outside.png"
+    },
+    {
+      "name": "Paypal",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Paypal.png"
+    },
+    {
+      "name": "Pornhub",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Pornhub.png"
+    },
+    {
+      "name": "PrimeVideo",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/PrimeVideo.png"
+    },
+    {
+      "name": "Proxy",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Proxy.png"
+    },
+    {
+      "name": "QQvideo",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/QQvideo.png"
+    },
+    {
+      "name": "Reject",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Reject.png"
+    },
+    {
+      "name": "Speedtest",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Speedtest.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Spotify.png"
+    },
+    {
+      "name": "SSID",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/SSID.png"
+    },
+    {
+      "name": "SSport+",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/SSport%2B.png"
+    },
+    {
+      "name": "Star+",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Star%2B.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Telegram.png"
+    },
+    {
+      "name": "TestFlight",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/TestFlight.png"
+    },
+    {
+      "name": "Tiktok",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Tiktok.png"
+    },
+    {
+      "name": "TVBAnywhere+",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/TVBAnywhere%2B.png"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Twitter.png"
+    },
+    {
+      "name": "Weibo",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Weibo.png"
+    },
+    {
+      "name": "Whatsapp",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Whatsapp.png"
+    },
+    {
+      "name": "Youtube",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/Policy-Filter/Youtube.png"
+    },
+    {
+      "name": "10000",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/10000.png"
+    },
+    {
+      "name": "10001",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/10001.png"
+    },
+    {
+      "name": "10086",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/10086.png"
+    },
+    {
+      "name": "Aiqiyi",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Aiqiyi.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Bilibili.png"
+    },
+    {
+      "name": "Bububao",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Bububao.png"
+    },
+    {
+      "name": "Chunfengzhuan",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Chunfengzhuan.png"
+    },
+    {
+      "name": "Conghua",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Conghua.png"
+    },
+    {
+      "name": "Dianshijia",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Dianshijia.png"
+    },
+    {
+      "name": "Didi",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Didi.png"
+    },
+    {
+      "name": "Duokandian",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Duokandian.png"
+    },
+    {
+      "name": "Fanli",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Fanli.png"
+    },
+    {
+      "name": "Fanqiekankan",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Fanqiekankan.png"
+    },
+    {
+      "name": "JD01",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/JD01.png"
+    },
+    {
+      "name": "JD02",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/JD02.png"
+    },
+    {
+      "name": "JDBean",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/JDBean.png"
+    },
+    {
+      "name": "Kuaishou",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Kuaishou.png"
+    },
+    {
+      "name": "Langguoyy",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Langguoyy.png"
+    },
+    {
+      "name": "Luka",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Luka.png"
+    },
+    {
+      "name": "Mangotv",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Mangotv.png"
+    },
+    {
+      "name": "Netease",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Netease.png"
+    },
+    {
+      "name": "NeteaseNews",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/NeteaseNews.png"
+    },
+    {
+      "name": "OpenL",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/OpenL.png"
+    },
+    {
+      "name": "Qczj",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Qczj.png"
+    },
+    {
+      "name": "QQread",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/QQread.png"
+    },
+    {
+      "name": "QQreads",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/QQreads.png"
+    },
+    {
+      "name": "Quanminyuedong",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Quanminyuedong.png"
+    },
+    {
+      "name": "Shuimianzhuan",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Shuimianzhuan.png"
+    },
+    {
+      "name": "Shuqixiaoshuo",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Shuqixiaoshuo.png"
+    },
+    {
+      "name": "TTyuyin",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/TTyuyin.png"
+    },
+    {
+      "name": "VSH",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/VSH.png"
+    },
+    {
+      "name": "Weikezongzhi",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Weikezongzhi.png"
+    },
+    {
+      "name": "Wenlvkandian",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Wenlvkandian.png"
+    },
+    {
+      "name": "Wps",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Wps.png"
+    },
+    {
+      "name": "Xiaopu",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Xiaopu.png"
+    },
+    {
+      "name": "Ximalaya",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Ximalaya.png"
+    },
+    {
+      "name": "Ximei",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Ximei.png"
+    },
+    {
+      "name": "Xinyunzhuandian",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Xinyunzhuandian.png"
+    },
+    {
+      "name": "Xuanshangmiao",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Xuanshangmiao.png"
+    },
+    {
+      "name": "Yangguangguoyuan",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Yangguangguoyuan.png"
+    },
+    {
+      "name": "Youth",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Youth.png"
+    },
+    {
+      "name": "Yuedongzu",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Yuedongzu.png"
+    },
+    {
+      "name": "Yunsaoma",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Yunsaoma.png"
+    },
+    {
+      "name": "Zhimashipin",
+      "url": "https://cdn.jsdelivr.net/gh/erdongchanyo/icon@main/taskicon/Zhimashipin.png"
+    }
+  ]
+}

@@ -1,0 +1,3210 @@
+{
+  "name": "Hand-Painted-icon",
+  "description": "手绘风格 108px PNG 图标集",
+  "icons": [
+    {
+      "name": "Airplane",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Airplane.png"
+    },
+    {
+      "name": "Availability",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Availability.png"
+    },
+    {
+      "name": "Barbershop_Pole",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Barbershop_Pole.png"
+    },
+    {
+      "name": "Bathrobe",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Bathrobe.png"
+    },
+    {
+      "name": "Bathtub",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Bathtub.png"
+    },
+    {
+      "name": "Bell_Boy",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Bell_Boy.png"
+    },
+    {
+      "name": "Breakfast",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Breakfast.png"
+    },
+    {
+      "name": "Car_Parking",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Car_Parking.png"
+    },
+    {
+      "name": "Cctv_Camera",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Cctv_Camera.png"
+    },
+    {
+      "name": "Champagne.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Champagne.orig.png"
+    },
+    {
+      "name": "Champagne",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Champagne.png"
+    },
+    {
+      "name": "Charging",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Charging.png"
+    },
+    {
+      "name": "Clothes_Hanger",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Clothes_Hanger.png"
+    },
+    {
+      "name": "Coffee_Pot",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Coffee_Pot.png"
+    },
+    {
+      "name": "Credit_Card",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Credit_Card.png"
+    },
+    {
+      "name": "Do_Not_Disturb",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Do_Not_Disturb.png"
+    },
+    {
+      "name": "Double_Bed",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Double_Bed.png"
+    },
+    {
+      "name": "Dumbbell",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Dumbbell.png"
+    },
+    {
+      "name": "Fire_Extinguisher",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Fire_Extinguisher.png"
+    },
+    {
+      "name": "Food_Tray",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Food_Tray.png"
+    },
+    {
+      "name": "Free_Wifi",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Free_Wifi.png"
+    },
+    {
+      "name": "Hair_Dryer",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Hair_Dryer.png"
+    },
+    {
+      "name": "Hotel",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Hotel.png"
+    },
+    {
+      "name": "Hotel_Bell",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Hotel_Bell.png"
+    },
+    {
+      "name": "Hotel_Sign",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Hotel_Sign.png"
+    },
+    {
+      "name": "Luggage",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Luggage.png"
+    },
+    {
+      "name": "Luggage_Cart",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Luggage_Cart.png"
+    },
+    {
+      "name": "Map",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Map.png"
+    },
+    {
+      "name": "Money_Exchange",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Money_Exchange.png"
+    },
+    {
+      "name": "No_Smoking",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/No_Smoking.png"
+    },
+    {
+      "name": "Occupied",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Occupied.png"
+    },
+    {
+      "name": "Online_Booking.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Online_Booking.orig.png"
+    },
+    {
+      "name": "Online_Booking",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Online_Booking.png"
+    },
+    {
+      "name": "Passport",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Passport.png"
+    },
+    {
+      "name": "Receptionist",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Receptionist.png"
+    },
+    {
+      "name": "Restaurant",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Restaurant.png"
+    },
+    {
+      "name": "Review",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Review.png"
+    },
+    {
+      "name": "Room_Key.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Room_Key.orig.png"
+    },
+    {
+      "name": "Room_Key",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Room_Key.png"
+    },
+    {
+      "name": "Shower",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Shower.png"
+    },
+    {
+      "name": "Slippers",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Slippers.png"
+    },
+    {
+      "name": "Sofa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Sofa.png"
+    },
+    {
+      "name": "Spa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Spa.png"
+    },
+    {
+      "name": "Taxi",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Taxi.png"
+    },
+    {
+      "name": "Tea_Mug",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Tea_Mug.png"
+    },
+    {
+      "name": "Toilet",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Toilet.png"
+    },
+    {
+      "name": "Toothbrush",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Toothbrush.png"
+    },
+    {
+      "name": "Towel",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Towel.png"
+    },
+    {
+      "name": "Tv_Screen",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Tv_Screen.png"
+    },
+    {
+      "name": "Washing_Machine",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Washing_Machine.png"
+    },
+    {
+      "name": "Alarm",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Alarm.png"
+    },
+    {
+      "name": "Bag",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Bag.png"
+    },
+    {
+      "name": "Bandage",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Bandage.png"
+    },
+    {
+      "name": "Bench_Press",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Bench_Press.png"
+    },
+    {
+      "name": "Book",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Book.png"
+    },
+    {
+      "name": "Bra",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Bra.png"
+    },
+    {
+      "name": "Calendar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Calendar.png"
+    },
+    {
+      "name": "Chat",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Chat.png"
+    },
+    {
+      "name": "Dumbbell.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Dumbbell.orig.png"
+    },
+    {
+      "name": "Dumbbell",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Dumbbell.png"
+    },
+    {
+      "name": "Expander.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Expander.orig.png"
+    },
+    {
+      "name": "Expander",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Expander.png"
+    },
+    {
+      "name": "Fitness_Ball",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Fitness_Ball.png"
+    },
+    {
+      "name": "Gloves",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Gloves.png"
+    },
+    {
+      "name": "Gym",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Gym.png"
+    },
+    {
+      "name": "Gymnastic_Rings",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Gymnastic_Rings.png"
+    },
+    {
+      "name": "Healthy",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Healthy.png"
+    },
+    {
+      "name": "Invoice",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Invoice.png"
+    },
+    {
+      "name": "Location",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Location.png"
+    },
+    {
+      "name": "Locker",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Locker.png"
+    },
+    {
+      "name": "Mannequin",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Mannequin.png"
+    },
+    {
+      "name": "Mat",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Mat.png"
+    },
+    {
+      "name": "Measure",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Measure.png"
+    },
+    {
+      "name": "Monitor",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Monitor.png"
+    },
+    {
+      "name": "Music_Player",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Music_Player.png"
+    },
+    {
+      "name": "Note",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Note.png"
+    },
+    {
+      "name": "Notepad",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Notepad.png"
+    },
+    {
+      "name": "Protein",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Protein.png"
+    },
+    {
+      "name": "Rope",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Rope.png"
+    },
+    {
+      "name": "Scales",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Scales.png"
+    },
+    {
+      "name": "Short",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Short.png"
+    },
+    {
+      "name": "Shower",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Shower.png"
+    },
+    {
+      "name": "Signboard",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Signboard.png"
+    },
+    {
+      "name": "Slim",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Slim.png"
+    },
+    {
+      "name": "Smartwatch",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Smartwatch.png"
+    },
+    {
+      "name": "Sneaker",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Sneaker.png"
+    },
+    {
+      "name": "Speed_Bag",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Speed_Bag.png"
+    },
+    {
+      "name": "Sportsman",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Sportsman.png"
+    },
+    {
+      "name": "Sportswoman",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Sportswoman.png"
+    },
+    {
+      "name": "Stopwatch",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Stopwatch.png"
+    },
+    {
+      "name": "Syringe",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Syringe.png"
+    },
+    {
+      "name": "Tank_Top",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Tank_Top.png"
+    },
+    {
+      "name": "Towels",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Towels.png"
+    },
+    {
+      "name": "Treadmill",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Treadmill.png"
+    },
+    {
+      "name": "Trellis",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Trellis.png"
+    },
+    {
+      "name": "Water",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Water.png"
+    },
+    {
+      "name": "Water_Bottle",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Water_Bottle.png"
+    },
+    {
+      "name": "Weight",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Weight.png"
+    },
+    {
+      "name": "Work_Out",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Work_Out.png"
+    },
+    {
+      "name": "24_Hours",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/24_Hours.png"
+    },
+    {
+      "name": "Burger",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Burger.png"
+    },
+    {
+      "name": "Cashless_Payment",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Cashless_Payment.png"
+    },
+    {
+      "name": "Checkout.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Checkout.orig.png"
+    },
+    {
+      "name": "Checkout",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Checkout.png"
+    },
+    {
+      "name": "Chicken_Bucket",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Chicken_Bucket.png"
+    },
+    {
+      "name": "Coffee_Cups",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Coffee_Cups.png"
+    },
+    {
+      "name": "Coffee_Shop",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Coffee_Shop.png"
+    },
+    {
+      "name": "Courier",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Courier.png"
+    },
+    {
+      "name": "Customer_Service",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Customer_Service.png"
+    },
+    {
+      "name": "Deliver",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Deliver.png"
+    },
+    {
+      "name": "Delivery",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery.png"
+    },
+    {
+      "name": "Delivery_Bike",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Bike.png"
+    },
+    {
+      "name": "Delivery_Courier",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Courier.png"
+    },
+    {
+      "name": "Delivery_Man",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Man.png"
+    },
+    {
+      "name": "Delivery_Truck.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Truck.orig.png"
+    },
+    {
+      "name": "Delivery_Truck",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Truck.png"
+    },
+    {
+      "name": "Discount_Voucher",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Discount_Voucher.png"
+    },
+    {
+      "name": "Door_Delivery",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Door_Delivery.png"
+    },
+    {
+      "name": "Fast_Food.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Fast_Food.orig.png"
+    },
+    {
+      "name": "Fast_Food",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Fast_Food.png"
+    },
+    {
+      "name": "Food_Delivery.orig 2",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%202.png"
+    },
+    {
+      "name": "Food_Delivery.orig 3",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%203.png"
+    },
+    {
+      "name": "Food_Delivery.orig 4",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%204.png"
+    },
+    {
+      "name": "Food_Delivery.orig 5",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%205.png"
+    },
+    {
+      "name": "Food_Delivery.orig 6",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%206.png"
+    },
+    {
+      "name": "Food_Delivery.orig 7",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%207.png"
+    },
+    {
+      "name": "Food_Delivery.orig 8",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%208.png"
+    },
+    {
+      "name": "Food_Delivery.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig.png"
+    },
+    {
+      "name": "Food_Delivery",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.png"
+    },
+    {
+      "name": "Food_Pack",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Pack.png"
+    },
+    {
+      "name": "Food_Tray",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Tray.png"
+    },
+    {
+      "name": "French_Fries",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/French_Fries.png"
+    },
+    {
+      "name": "Online_Order",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Online_Order.png"
+    },
+    {
+      "name": "Online_Store",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Online_Store.png"
+    },
+    {
+      "name": "Order_Food.orig 2",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.orig%202.png"
+    },
+    {
+      "name": "Order_Food.orig 3",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.orig%203.png"
+    },
+    {
+      "name": "Order_Food.orig 4",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.orig%204.png"
+    },
+    {
+      "name": "Order_Food.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.orig.png"
+    },
+    {
+      "name": "Order_Food",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.png"
+    },
+    {
+      "name": "Pizza.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Pizza.orig.png"
+    },
+    {
+      "name": "Pizza",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Pizza.png"
+    },
+    {
+      "name": "Rating",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Rating.png"
+    },
+    {
+      "name": "Restaurant",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Restaurant.png"
+    },
+    {
+      "name": "Rice",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Rice.png"
+    },
+    {
+      "name": "Shopping_Cart.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Shopping_Cart.orig.png"
+    },
+    {
+      "name": "Shopping_Cart",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Shopping_Cart.png"
+    },
+    {
+      "name": "Smartphone",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Smartphone.png"
+    },
+    {
+      "name": "Soft_Drink",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Soft_Drink.png"
+    },
+    {
+      "name": "Tracking",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Tracking.png"
+    },
+    {
+      "name": "Account",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Account.png"
+    },
+    {
+      "name": "Admin",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Admin.png"
+    },
+    {
+      "name": "Adwords",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Adwords.png"
+    },
+    {
+      "name": "Browser",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Browser.png"
+    },
+    {
+      "name": "Business",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Business.png"
+    },
+    {
+      "name": "Calendar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Calendar.png"
+    },
+    {
+      "name": "Docs",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Docs.png"
+    },
+    {
+      "name": "Drive",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Drive.png"
+    },
+    {
+      "name": "Forms",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Forms.png"
+    },
+    {
+      "name": "Gmail",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Gmail.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Google.png"
+    },
+    {
+      "name": "Google_Maps",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Google_Maps.png"
+    },
+    {
+      "name": "Google_Plus",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Google_Plus.png"
+    },
+    {
+      "name": "Hangouts",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Hangouts.png"
+    },
+    {
+      "name": "News",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/News.png"
+    },
+    {
+      "name": "Photos",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Photos.png"
+    },
+    {
+      "name": "PlayStore",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/PlayStore.png"
+    },
+    {
+      "name": "Sheets",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Sheets.png"
+    },
+    {
+      "name": "Slides",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Slides.png"
+    },
+    {
+      "name": "Translate",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Translate.png"
+    },
+    {
+      "name": "Vault",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Vault.png"
+    },
+    {
+      "name": "Voice",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Voice.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/YouTube.png"
+    },
+    {
+      "name": "Abkhazia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Abkhazia.png"
+    },
+    {
+      "name": "Afghanistan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Afghanistan.png"
+    },
+    {
+      "name": "Aland_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Aland_Islands.png"
+    },
+    {
+      "name": "Albania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Albania.png"
+    },
+    {
+      "name": "Algeria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Algeria.png"
+    },
+    {
+      "name": "American_Samoa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/American_Samoa.png"
+    },
+    {
+      "name": "Andorra",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Andorra.png"
+    },
+    {
+      "name": "Angola",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Angola.png"
+    },
+    {
+      "name": "Anguilla",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Anguilla.png"
+    },
+    {
+      "name": "Antigua_And_Barbuda",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Antigua_And_Barbuda.png"
+    },
+    {
+      "name": "Argentina",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Argentina.png"
+    },
+    {
+      "name": "Armenia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Armenia.png"
+    },
+    {
+      "name": "Aruba",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Aruba.png"
+    },
+    {
+      "name": "Australia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Australia.png"
+    },
+    {
+      "name": "Austria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Austria.png"
+    },
+    {
+      "name": "Azerbaijan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Azerbaijan.png"
+    },
+    {
+      "name": "Azores_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Azores_Islands.png"
+    },
+    {
+      "name": "Bahamas",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bahamas.png"
+    },
+    {
+      "name": "Bahrain",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bahrain.png"
+    },
+    {
+      "name": "Balearic_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Balearic_Islands.png"
+    },
+    {
+      "name": "Bangladesh",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bangladesh.png"
+    },
+    {
+      "name": "Barbados",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Barbados.png"
+    },
+    {
+      "name": "Basque_Country",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Basque_Country.png"
+    },
+    {
+      "name": "Belarus",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Belarus.png"
+    },
+    {
+      "name": "Belgium",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Belgium.png"
+    },
+    {
+      "name": "Belize",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Belize.png"
+    },
+    {
+      "name": "Benin",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Benin.png"
+    },
+    {
+      "name": "Bermuda",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bermuda.png"
+    },
+    {
+      "name": "Bhutan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bhutan.png"
+    },
+    {
+      "name": "Bolivia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bolivia.png"
+    },
+    {
+      "name": "Bonaire",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bonaire.png"
+    },
+    {
+      "name": "Bosnia_And_Herzegovina",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bosnia_And_Herzegovina.png"
+    },
+    {
+      "name": "Botswana",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Botswana.png"
+    },
+    {
+      "name": "Brazil",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Brazil.png"
+    },
+    {
+      "name": "British_Columbia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/British_Columbia.png"
+    },
+    {
+      "name": "British_Indian_Ocean_Territory",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/British_Indian_Ocean_Territory.png"
+    },
+    {
+      "name": "British_Virgin_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/British_Virgin_Islands.png"
+    },
+    {
+      "name": "Brunei",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Brunei.png"
+    },
+    {
+      "name": "Bulgaria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Bulgaria.png"
+    },
+    {
+      "name": "Burkina_Faso",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Burkina_Faso.png"
+    },
+    {
+      "name": "Burundi",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Burundi.png"
+    },
+    {
+      "name": "Cambodia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Cambodia.png"
+    },
+    {
+      "name": "Cameroon",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Cameroon.png"
+    },
+    {
+      "name": "Canada",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Canada.png"
+    },
+    {
+      "name": "Canary_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Canary_Islands.png"
+    },
+    {
+      "name": "Cape_Verde",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Cape_Verde.png"
+    },
+    {
+      "name": "Cayman_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Cayman_Islands.png"
+    },
+    {
+      "name": "Central_African_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Central_African_Republic.png"
+    },
+    {
+      "name": "Ceuta",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Ceuta.png"
+    },
+    {
+      "name": "Chad",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Chad.png"
+    },
+    {
+      "name": "Chile",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Chile.png"
+    },
+    {
+      "name": "China",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/China.png"
+    },
+    {
+      "name": "Christmas_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Christmas_Island.png"
+    },
+    {
+      "name": "Cocos_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Cocos_Island.png"
+    },
+    {
+      "name": "Colombia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Colombia.png"
+    },
+    {
+      "name": "Comoros",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Comoros.png"
+    },
+    {
+      "name": "Cook_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Cook_Islands.png"
+    },
+    {
+      "name": "Corsica",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Corsica.png"
+    },
+    {
+      "name": "Costa_Rica",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Costa_Rica.png"
+    },
+    {
+      "name": "Croatia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Croatia.png"
+    },
+    {
+      "name": "Cuba",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Cuba.png"
+    },
+    {
+      "name": "Curacao",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Curacao.png"
+    },
+    {
+      "name": "Cyprus",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Cyprus.png"
+    },
+    {
+      "name": "Czech_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Czech_Republic.png"
+    },
+    {
+      "name": "Democratic_Republic_Of_Congo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Democratic_Republic_Of_Congo.png"
+    },
+    {
+      "name": "Denmark",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Denmark.png"
+    },
+    {
+      "name": "Djibouti",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Djibouti.png"
+    },
+    {
+      "name": "Dominica",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Dominica.png"
+    },
+    {
+      "name": "Dominican_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Dominican_Republic.png"
+    },
+    {
+      "name": "East_Timor",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/East_Timor.png"
+    },
+    {
+      "name": "Ecuador",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Ecuador.png"
+    },
+    {
+      "name": "Egypt",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Egypt.png"
+    },
+    {
+      "name": "El_Salvador",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/El_Salvador.png"
+    },
+    {
+      "name": "England",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/England.png"
+    },
+    {
+      "name": "Equatorial_Guinea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Equatorial_Guinea.png"
+    },
+    {
+      "name": "Eritrea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Eritrea.png"
+    },
+    {
+      "name": "Estonia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Estonia.png"
+    },
+    {
+      "name": "Ethiopia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Ethiopia.png"
+    },
+    {
+      "name": "European_Union",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/European_Union.png"
+    },
+    {
+      "name": "Falkland_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Falkland_Islands.png"
+    },
+    {
+      "name": "Faroe_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Faroe_Islands.png"
+    },
+    {
+      "name": "Fiji",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Fiji.png"
+    },
+    {
+      "name": "Finland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Finland.png"
+    },
+    {
+      "name": "France",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/France.png"
+    },
+    {
+      "name": "French_Polynesia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/French_Polynesia.png"
+    },
+    {
+      "name": "Gabon",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Gabon.png"
+    },
+    {
+      "name": "Galapagos_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Galapagos_Islands.png"
+    },
+    {
+      "name": "Gambia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Gambia.png"
+    },
+    {
+      "name": "Georgia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Georgia.png"
+    },
+    {
+      "name": "Germany",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Germany.png"
+    },
+    {
+      "name": "Ghana",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Ghana.png"
+    },
+    {
+      "name": "Gibraltar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Gibraltar.png"
+    },
+    {
+      "name": "Greece",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Greece.png"
+    },
+    {
+      "name": "Greenland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Greenland.png"
+    },
+    {
+      "name": "Grenada",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Grenada.png"
+    },
+    {
+      "name": "Guam",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Guam.png"
+    },
+    {
+      "name": "Guatemala",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Guatemala.png"
+    },
+    {
+      "name": "Guernsey",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Guernsey.png"
+    },
+    {
+      "name": "Guinea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Guinea.png"
+    },
+    {
+      "name": "Guinea_Bissau",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Guinea_Bissau.png"
+    },
+    {
+      "name": "Guyana",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Guyana.png"
+    },
+    {
+      "name": "Haiti",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Haiti.png"
+    },
+    {
+      "name": "Hawaii",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Hawaii.png"
+    },
+    {
+      "name": "Honduras",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Honduras.png"
+    },
+    {
+      "name": "Hong_Kong",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Hong_Kong.png"
+    },
+    {
+      "name": "Hungary",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Hungary.png"
+    },
+    {
+      "name": "Iceland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Iceland.png"
+    },
+    {
+      "name": "India",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/India.png"
+    },
+    {
+      "name": "Indonesia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Indonesia.png"
+    },
+    {
+      "name": "Iran",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Iran.png"
+    },
+    {
+      "name": "Iraq",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Iraq.png"
+    },
+    {
+      "name": "Ireland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Ireland.png"
+    },
+    {
+      "name": "Isle_Of_Man",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Isle_Of_Man.png"
+    },
+    {
+      "name": "Israel",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Israel.png"
+    },
+    {
+      "name": "Italy",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Italy.png"
+    },
+    {
+      "name": "Ivory_Coast",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Ivory_Coast.png"
+    },
+    {
+      "name": "Jamaica",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Jamaica.png"
+    },
+    {
+      "name": "Japan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Japan.png"
+    },
+    {
+      "name": "Jersey",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Jersey.png"
+    },
+    {
+      "name": "Jordan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Jordan.png"
+    },
+    {
+      "name": "Kazakhstan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Kazakhstan.png"
+    },
+    {
+      "name": "Kenya",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Kenya.png"
+    },
+    {
+      "name": "Kiribati",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Kiribati.png"
+    },
+    {
+      "name": "Kosovo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Kosovo.png"
+    },
+    {
+      "name": "Kwait",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Kwait.png"
+    },
+    {
+      "name": "Kyrgyzstan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Kyrgyzstan.png"
+    },
+    {
+      "name": "Laos",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Laos.png"
+    },
+    {
+      "name": "Latvia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Latvia.png"
+    },
+    {
+      "name": "Lebanon",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Lebanon.png"
+    },
+    {
+      "name": "Lesotho",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Lesotho.png"
+    },
+    {
+      "name": "Liberia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Liberia.png"
+    },
+    {
+      "name": "Libya",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Libya.png"
+    },
+    {
+      "name": "Liechtenstein",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Liechtenstein.png"
+    },
+    {
+      "name": "Lithuania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Lithuania.png"
+    },
+    {
+      "name": "Luxembourg",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Luxembourg.png"
+    },
+    {
+      "name": "Macao",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Macao.png"
+    },
+    {
+      "name": "Madagascar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Madagascar.png"
+    },
+    {
+      "name": "Madeira",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Madeira.png"
+    },
+    {
+      "name": "Malasya",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Malasya.png"
+    },
+    {
+      "name": "Malawi",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Malawi.png"
+    },
+    {
+      "name": "Maldives",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Maldives.png"
+    },
+    {
+      "name": "Mali",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Mali.png"
+    },
+    {
+      "name": "Malta",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Malta.png"
+    },
+    {
+      "name": "Marshall_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Marshall_Island.png"
+    },
+    {
+      "name": "Martinique",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Martinique.png"
+    },
+    {
+      "name": "Mauritania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Mauritania.png"
+    },
+    {
+      "name": "Mauritius",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Mauritius.png"
+    },
+    {
+      "name": "Melilla",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Melilla.png"
+    },
+    {
+      "name": "Mexico",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Mexico.png"
+    },
+    {
+      "name": "Micronesia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Micronesia.png"
+    },
+    {
+      "name": "Moldova",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Moldova.png"
+    },
+    {
+      "name": "Monaco",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Monaco.png"
+    },
+    {
+      "name": "Mongolia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Mongolia.png"
+    },
+    {
+      "name": "Montenegro",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Montenegro.png"
+    },
+    {
+      "name": "Montserrat",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Montserrat.png"
+    },
+    {
+      "name": "Morocco",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Morocco.png"
+    },
+    {
+      "name": "Mozambique",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Mozambique.png"
+    },
+    {
+      "name": "Myanmar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Myanmar.png"
+    },
+    {
+      "name": "Nagorno_Karabakh_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Nagorno_Karabakh_Republic.png"
+    },
+    {
+      "name": "Namibia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Namibia.png"
+    },
+    {
+      "name": "Nauru",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Nauru.png"
+    },
+    {
+      "name": "Nepal",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Nepal.png"
+    },
+    {
+      "name": "Netherlands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Netherlands.png"
+    },
+    {
+      "name": "New_Zealand",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/New_Zealand.png"
+    },
+    {
+      "name": "Nicaragua",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Nicaragua.png"
+    },
+    {
+      "name": "Niger",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Niger.png"
+    },
+    {
+      "name": "Nigeria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Nigeria.png"
+    },
+    {
+      "name": "Niue",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Niue.png"
+    },
+    {
+      "name": "Norfolk_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Norfolk_Island.png"
+    },
+    {
+      "name": "North_Korea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/North_Korea.png"
+    },
+    {
+      "name": "Northern_Cyprus",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Northern_Cyprus.png"
+    },
+    {
+      "name": "Northern_Marianas_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Northern_Marianas_Islands.png"
+    },
+    {
+      "name": "Norway",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Norway.png"
+    },
+    {
+      "name": "Oman",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Oman.png"
+    },
+    {
+      "name": "Ossetia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Ossetia.png"
+    },
+    {
+      "name": "Otan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Otan.png"
+    },
+    {
+      "name": "Pakistan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Pakistan.png"
+    },
+    {
+      "name": "Palau",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Palau.png"
+    },
+    {
+      "name": "Palestine",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Palestine.png"
+    },
+    {
+      "name": "Panama",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Panama.png"
+    },
+    {
+      "name": "Papua_New_Guinea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Papua_New_Guinea.png"
+    },
+    {
+      "name": "Paraguay",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Paraguay.png"
+    },
+    {
+      "name": "Peru",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Peru.png"
+    },
+    {
+      "name": "Philippines",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Philippines.png"
+    },
+    {
+      "name": "Pitcairn_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Pitcairn_Islands.png"
+    },
+    {
+      "name": "Portugal",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Portugal.png"
+    },
+    {
+      "name": "Puerto_Rico",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Puerto_Rico.png"
+    },
+    {
+      "name": "Qatar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Qatar.png"
+    },
+    {
+      "name": "Rapa_Nui",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Rapa_Nui.png"
+    },
+    {
+      "name": "Republic_Of_Macedonia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Republic_Of_Macedonia.png"
+    },
+    {
+      "name": "Republic_Of_Poland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Republic_Of_Poland.png"
+    },
+    {
+      "name": "Republic_Of_The_Congo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Republic_Of_The_Congo.png"
+    },
+    {
+      "name": "Romania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Romania.png"
+    },
+    {
+      "name": "Russia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Russia.png"
+    },
+    {
+      "name": "Rwanda",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Rwanda.png"
+    },
+    {
+      "name": "Saba_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Saba_Island.png"
+    },
+    {
+      "name": "Sahrawi_Arab_Democratic_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sahrawi_Arab_Democratic_Republic.png"
+    },
+    {
+      "name": "Saint_Kitts_And_Nevis",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Saint_Kitts_And_Nevis.png"
+    },
+    {
+      "name": "Samoa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Samoa.png"
+    },
+    {
+      "name": "San_Marino",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/San_Marino.png"
+    },
+    {
+      "name": "Sao_Tome_And_Prince",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sao_Tome_And_Prince.png"
+    },
+    {
+      "name": "Sardinia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sardinia.png"
+    },
+    {
+      "name": "Saudi_Arabia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Saudi_Arabia.png"
+    },
+    {
+      "name": "Scotland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Scotland.png"
+    },
+    {
+      "name": "Senegal",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Senegal.png"
+    },
+    {
+      "name": "Serbia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Serbia.png"
+    },
+    {
+      "name": "Seychelles",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Seychelles.png"
+    },
+    {
+      "name": "Sicily",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sicily.png"
+    },
+    {
+      "name": "Sierra_Leone",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sierra_Leone.png"
+    },
+    {
+      "name": "Singapore",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Singapore.png"
+    },
+    {
+      "name": "Sint_Eustatius",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sint_Eustatius.png"
+    },
+    {
+      "name": "Sint_Maarten",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sint_Maarten.png"
+    },
+    {
+      "name": "Slovakia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Slovakia.png"
+    },
+    {
+      "name": "Slovenia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Slovenia.png"
+    },
+    {
+      "name": "Solomon_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Solomon_Islands.png"
+    },
+    {
+      "name": "Somalia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Somalia.png"
+    },
+    {
+      "name": "Somaliland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Somaliland.png"
+    },
+    {
+      "name": "South_Africa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/South_Africa.png"
+    },
+    {
+      "name": "South_Korea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/South_Korea.png"
+    },
+    {
+      "name": "South_Sudan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/South_Sudan.png"
+    },
+    {
+      "name": "Spain",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Spain.png"
+    },
+    {
+      "name": "Sri_Lanka",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sri_Lanka.png"
+    },
+    {
+      "name": "St_Barts",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/St_Barts.png"
+    },
+    {
+      "name": "St_Lucia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/St_Lucia.png"
+    },
+    {
+      "name": "St_Vincent_And_The_Grenadines",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/St_Vincent_And_The_Grenadines.png"
+    },
+    {
+      "name": "Sudan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sudan.png"
+    },
+    {
+      "name": "Suriname",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Suriname.png"
+    },
+    {
+      "name": "Swaziland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Swaziland.png"
+    },
+    {
+      "name": "Sweden",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Sweden.png"
+    },
+    {
+      "name": "Switzerland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Switzerland.png"
+    },
+    {
+      "name": "Syria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Syria.png"
+    },
+    {
+      "name": "Taiwan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Taiwan.png"
+    },
+    {
+      "name": "Tajikistan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Tajikistan.png"
+    },
+    {
+      "name": "Tanzania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Tanzania.png"
+    },
+    {
+      "name": "Thailand",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Thailand.png"
+    },
+    {
+      "name": "Tibet",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Tibet.png"
+    },
+    {
+      "name": "Togo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Togo.png"
+    },
+    {
+      "name": "Tokelau",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Tokelau.png"
+    },
+    {
+      "name": "Tonga",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Tonga.png"
+    },
+    {
+      "name": "Transnistria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Transnistria.png"
+    },
+    {
+      "name": "Trinidad_And_Tobago",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Trinidad_And_Tobago.png"
+    },
+    {
+      "name": "Tunisia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Tunisia.png"
+    },
+    {
+      "name": "Turkey",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Turkey.png"
+    },
+    {
+      "name": "Turkmenistan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Turkmenistan.png"
+    },
+    {
+      "name": "Turks_And_Caicos",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Turks_And_Caicos.png"
+    },
+    {
+      "name": "Tuvalu",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Tuvalu.png"
+    },
+    {
+      "name": "Tuvalu_1",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Tuvalu_1.png"
+    },
+    {
+      "name": "Uganda",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Uganda.png"
+    },
+    {
+      "name": "Ukraine",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Ukraine.png"
+    },
+    {
+      "name": "United_Arab_Emirates",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/United_Arab_Emirates.png"
+    },
+    {
+      "name": "United_Kingdom",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/United_Kingdom.png"
+    },
+    {
+      "name": "United_Nations",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/United_Nations.png"
+    },
+    {
+      "name": "United_States",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/United_States.png"
+    },
+    {
+      "name": "Uruguay",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Uruguay.png"
+    },
+    {
+      "name": "Uzbekistn",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Uzbekistn.png"
+    },
+    {
+      "name": "Vanuatu",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Vanuatu.png"
+    },
+    {
+      "name": "Vatican_City",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Vatican_City.png"
+    },
+    {
+      "name": "Venezuela",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Venezuela.png"
+    },
+    {
+      "name": "Vietnam",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Vietnam.png"
+    },
+    {
+      "name": "Virgin_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Virgin_Islands.png"
+    },
+    {
+      "name": "Wales",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Wales.png"
+    },
+    {
+      "name": "Yemen",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Yemen.png"
+    },
+    {
+      "name": "Zambia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Zambia.png"
+    },
+    {
+      "name": "Zimbabwe",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rectangular/Zimbabwe.png"
+    },
+    {
+      "name": "Abkhazia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Abkhazia.png"
+    },
+    {
+      "name": "Afghanistan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Afghanistan.png"
+    },
+    {
+      "name": "Aland_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Aland_Islands.png"
+    },
+    {
+      "name": "Albania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Albania.png"
+    },
+    {
+      "name": "Algeria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Algeria.png"
+    },
+    {
+      "name": "American_Samoa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/American_Samoa.png"
+    },
+    {
+      "name": "Andorra",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Andorra.png"
+    },
+    {
+      "name": "Angola",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Angola.png"
+    },
+    {
+      "name": "Anguilla",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Anguilla.png"
+    },
+    {
+      "name": "Antigua_And_Barbuda",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Antigua_And_Barbuda.png"
+    },
+    {
+      "name": "Argentina",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Argentina.png"
+    },
+    {
+      "name": "Armenia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Armenia.png"
+    },
+    {
+      "name": "Aruba",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Aruba.png"
+    },
+    {
+      "name": "Australia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Australia.png"
+    },
+    {
+      "name": "Austria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Austria.png"
+    },
+    {
+      "name": "Azerbaijan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Azerbaijan.png"
+    },
+    {
+      "name": "Azores_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Azores_Islands.png"
+    },
+    {
+      "name": "Bahamas",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bahamas.png"
+    },
+    {
+      "name": "Bahrain",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bahrain.png"
+    },
+    {
+      "name": "Balearic_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Balearic_Islands.png"
+    },
+    {
+      "name": "Bangladesh",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bangladesh.png"
+    },
+    {
+      "name": "Barbados",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Barbados.png"
+    },
+    {
+      "name": "Basque_Country",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Basque_Country.png"
+    },
+    {
+      "name": "Belarus",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Belarus.png"
+    },
+    {
+      "name": "Belgium",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Belgium.png"
+    },
+    {
+      "name": "Belize",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Belize.png"
+    },
+    {
+      "name": "Benin",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Benin.png"
+    },
+    {
+      "name": "Bermuda",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bermuda.png"
+    },
+    {
+      "name": "Bhutan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bhutan.png"
+    },
+    {
+      "name": "Bolivia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bolivia.png"
+    },
+    {
+      "name": "Bonaire",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bonaire.png"
+    },
+    {
+      "name": "Bosnia_And_Herzegovina",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bosnia_And_Herzegovina.png"
+    },
+    {
+      "name": "Botswana",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Botswana.png"
+    },
+    {
+      "name": "Brazil",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Brazil.png"
+    },
+    {
+      "name": "British_Columbia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/British_Columbia.png"
+    },
+    {
+      "name": "British_Indian_Ocean_Territory",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/British_Indian_Ocean_Territory.png"
+    },
+    {
+      "name": "British_Virgin_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/British_Virgin_Islands.png"
+    },
+    {
+      "name": "Brunei",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Brunei.png"
+    },
+    {
+      "name": "Bulgaria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bulgaria.png"
+    },
+    {
+      "name": "Burkina_Faso",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Burkina_Faso.png"
+    },
+    {
+      "name": "Burundi",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Burundi.png"
+    },
+    {
+      "name": "Cambodia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cambodia.png"
+    },
+    {
+      "name": "Cameroon",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cameroon.png"
+    },
+    {
+      "name": "Canada",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Canada.png"
+    },
+    {
+      "name": "Canary_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Canary_Islands.png"
+    },
+    {
+      "name": "Cape_Verde",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cape_Verde.png"
+    },
+    {
+      "name": "Cayman_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cayman_Islands.png"
+    },
+    {
+      "name": "Central_African_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Central_African_Republic.png"
+    },
+    {
+      "name": "Ceuta",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ceuta.png"
+    },
+    {
+      "name": "Chad",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Chad.png"
+    },
+    {
+      "name": "Chile",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Chile.png"
+    },
+    {
+      "name": "China",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png"
+    },
+    {
+      "name": "Christmas_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Christmas_Island.png"
+    },
+    {
+      "name": "Cocos_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cocos_Island.png"
+    },
+    {
+      "name": "Colombia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Colombia.png"
+    },
+    {
+      "name": "Comoros",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Comoros.png"
+    },
+    {
+      "name": "Cook_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cook_Islands.png"
+    },
+    {
+      "name": "Corsica",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Corsica.png"
+    },
+    {
+      "name": "Costa_Rica",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Costa_Rica.png"
+    },
+    {
+      "name": "Croatia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Croatia.png"
+    },
+    {
+      "name": "Cuba",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cuba.png"
+    },
+    {
+      "name": "Curacao",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Curacao.png"
+    },
+    {
+      "name": "Cyprus",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cyprus.png"
+    },
+    {
+      "name": "Czech_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Czech_Republic.png"
+    },
+    {
+      "name": "Democratic_Republic_Of_Congo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Democratic_Republic_Of_Congo.png"
+    },
+    {
+      "name": "Denmark",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Denmark.png"
+    },
+    {
+      "name": "Djibouti",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Djibouti.png"
+    },
+    {
+      "name": "Dominica",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Dominica.png"
+    },
+    {
+      "name": "Dominican_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Dominican_Republic.png"
+    },
+    {
+      "name": "East_Timor",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/East_Timor.png"
+    },
+    {
+      "name": "Ecuador",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ecuador.png"
+    },
+    {
+      "name": "Egypt",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Egypt.png"
+    },
+    {
+      "name": "El_Salvador",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/El_Salvador.png"
+    },
+    {
+      "name": "England",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/England.png"
+    },
+    {
+      "name": "Equatorial_Guinea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Equatorial_Guinea.png"
+    },
+    {
+      "name": "Eritrea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Eritrea.png"
+    },
+    {
+      "name": "Estonia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Estonia.png"
+    },
+    {
+      "name": "Ethiopia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ethiopia.png"
+    },
+    {
+      "name": "European_Union",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png"
+    },
+    {
+      "name": "Falkland_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Falkland_Islands.png"
+    },
+    {
+      "name": "Faroe_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Faroe_Islands.png"
+    },
+    {
+      "name": "Fiji",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Fiji.png"
+    },
+    {
+      "name": "Finland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Finland.png"
+    },
+    {
+      "name": "France",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/France.png"
+    },
+    {
+      "name": "French_Polynesia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/French_Polynesia.png"
+    },
+    {
+      "name": "Gabon",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Gabon.png"
+    },
+    {
+      "name": "Galapagos_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Galapagos_Islands.png"
+    },
+    {
+      "name": "Gambia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Gambia.png"
+    },
+    {
+      "name": "Georgia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Georgia.png"
+    },
+    {
+      "name": "Germany",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Germany.png"
+    },
+    {
+      "name": "Ghana",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ghana.png"
+    },
+    {
+      "name": "Gibraltar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Gibraltar.png"
+    },
+    {
+      "name": "Greece",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Greece.png"
+    },
+    {
+      "name": "Greenland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Greenland.png"
+    },
+    {
+      "name": "Grenada",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Grenada.png"
+    },
+    {
+      "name": "Guam",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guam.png"
+    },
+    {
+      "name": "Guatemala",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guatemala.png"
+    },
+    {
+      "name": "Guinea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guinea.png"
+    },
+    {
+      "name": "Guinea_Bissau",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guinea_Bissau.png"
+    },
+    {
+      "name": "Guyana",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guyana.png"
+    },
+    {
+      "name": "Haiti",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Haiti.png"
+    },
+    {
+      "name": "Hawaii",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hawaii.png"
+    },
+    {
+      "name": "Honduras",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Honduras.png"
+    },
+    {
+      "name": "Hong_Kong",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hong_Kong.png"
+    },
+    {
+      "name": "Hungary",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hungary.png"
+    },
+    {
+      "name": "Iceland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Iceland.png"
+    },
+    {
+      "name": "India",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/India.png"
+    },
+    {
+      "name": "Indonesia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Indonesia.png"
+    },
+    {
+      "name": "Iran",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Iran.png"
+    },
+    {
+      "name": "Iraq",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Iraq.png"
+    },
+    {
+      "name": "Ireland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ireland.png"
+    },
+    {
+      "name": "Isle_Of_Man",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Isle_Of_Man.png"
+    },
+    {
+      "name": "Israel",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Israel.png"
+    },
+    {
+      "name": "Italy",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Italy.png"
+    },
+    {
+      "name": "Ivory_Coast",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ivory_Coast.png"
+    },
+    {
+      "name": "Jamaica",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Jamaica.png"
+    },
+    {
+      "name": "Japan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Japan.png"
+    },
+    {
+      "name": "Jersey",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Jersey.png"
+    },
+    {
+      "name": "Jordan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Jordan.png"
+    },
+    {
+      "name": "Kazakhstan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kazakhstan.png"
+    },
+    {
+      "name": "Kenya",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kenya.png"
+    },
+    {
+      "name": "Kiribati",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kiribati.png"
+    },
+    {
+      "name": "Kosovo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kosovo.png"
+    },
+    {
+      "name": "Kuwait",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kuwait.png"
+    },
+    {
+      "name": "Kyrgyzstan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kyrgyzstan.png"
+    },
+    {
+      "name": "Laos",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Laos.png"
+    },
+    {
+      "name": "Latvia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Latvia.png"
+    },
+    {
+      "name": "Lebanon",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Lebanon.png"
+    },
+    {
+      "name": "Lesotho",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Lesotho.png"
+    },
+    {
+      "name": "Liberia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Liberia.png"
+    },
+    {
+      "name": "Libya",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Libya.png"
+    },
+    {
+      "name": "Liechtenstein",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Liechtenstein.png"
+    },
+    {
+      "name": "Lithuania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Lithuania.png"
+    },
+    {
+      "name": "Luxembourg",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Luxembourg.png"
+    },
+    {
+      "name": "Macao",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Macao.png"
+    },
+    {
+      "name": "Madagascar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Madagascar.png"
+    },
+    {
+      "name": "Madeira",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Madeira.png"
+    },
+    {
+      "name": "Malasya",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Malasya.png"
+    },
+    {
+      "name": "Malawi",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Malawi.png"
+    },
+    {
+      "name": "Maldives",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Maldives.png"
+    },
+    {
+      "name": "Mali",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mali.png"
+    },
+    {
+      "name": "Malta",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Malta.png"
+    },
+    {
+      "name": "Marshall_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Marshall_Island.png"
+    },
+    {
+      "name": "Martinique",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Martinique.png"
+    },
+    {
+      "name": "Mauritania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mauritania.png"
+    },
+    {
+      "name": "Mauritius",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mauritius.png"
+    },
+    {
+      "name": "Melilla",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Melilla.png"
+    },
+    {
+      "name": "Mexico",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mexico.png"
+    },
+    {
+      "name": "Micronesia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Micronesia.png"
+    },
+    {
+      "name": "Moldova",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Moldova.png"
+    },
+    {
+      "name": "Monaco",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Monaco.png"
+    },
+    {
+      "name": "Mongolia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mongolia.png"
+    },
+    {
+      "name": "Montenegro",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Montenegro.png"
+    },
+    {
+      "name": "Montserrat",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Montserrat.png"
+    },
+    {
+      "name": "Morocco",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Morocco.png"
+    },
+    {
+      "name": "Mozambique",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mozambique.png"
+    },
+    {
+      "name": "Myanmar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Myanmar.png"
+    },
+    {
+      "name": "Nagorno_Karabakh_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nagorno_Karabakh_Republic.png"
+    },
+    {
+      "name": "Namibia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Namibia.png"
+    },
+    {
+      "name": "Nauru",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nauru.png"
+    },
+    {
+      "name": "Nepal",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nepal.png"
+    },
+    {
+      "name": "Netherlands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Netherlands.png"
+    },
+    {
+      "name": "New_Zealand",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/New_Zealand.png"
+    },
+    {
+      "name": "Nicaragua",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nicaragua.png"
+    },
+    {
+      "name": "Niger",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Niger.png"
+    },
+    {
+      "name": "Nigeria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nigeria.png"
+    },
+    {
+      "name": "Niue",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Niue.png"
+    },
+    {
+      "name": "Norfolk_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Norfolk_Island.png"
+    },
+    {
+      "name": "North_Korea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/North_Korea.png"
+    },
+    {
+      "name": "Northern_Cyprus",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Northern_Cyprus.png"
+    },
+    {
+      "name": "Northern_Marianas_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Northern_Marianas_Islands.png"
+    },
+    {
+      "name": "Norway",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Norway.png"
+    },
+    {
+      "name": "Oman",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Oman.png"
+    },
+    {
+      "name": "Ossetia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ossetia.png"
+    },
+    {
+      "name": "Otan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Otan.png"
+    },
+    {
+      "name": "Pakistan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Pakistan.png"
+    },
+    {
+      "name": "Palau",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Palau.png"
+    },
+    {
+      "name": "Palestine",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Palestine.png"
+    },
+    {
+      "name": "Panama",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Panama.png"
+    },
+    {
+      "name": "Papua_New_Guinea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Papua_New_Guinea.png"
+    },
+    {
+      "name": "Paraguay",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Paraguay.png"
+    },
+    {
+      "name": "Peru",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Peru.png"
+    },
+    {
+      "name": "Philippines",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Philippines.png"
+    },
+    {
+      "name": "Pitcairn_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Pitcairn_Islands.png"
+    },
+    {
+      "name": "Portugal",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Portugal.png"
+    },
+    {
+      "name": "Puerto_Rico",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Puerto_Rico.png"
+    },
+    {
+      "name": "Qatar",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Qatar.png"
+    },
+    {
+      "name": "Rapa_Nui",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Rapa_Nui.png"
+    },
+    {
+      "name": "Republic_Of_Macedonia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Republic_Of_Macedonia.png"
+    },
+    {
+      "name": "Republic_Of_Poland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Republic_Of_Poland.png"
+    },
+    {
+      "name": "Republic_Of_The_Congo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Republic_Of_The_Congo.png"
+    },
+    {
+      "name": "Romania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Romania.png"
+    },
+    {
+      "name": "Russia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Russia.png"
+    },
+    {
+      "name": "Rwanda",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Rwanda.png"
+    },
+    {
+      "name": "Saba_Island",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Saba_Island.png"
+    },
+    {
+      "name": "Sahrawi_Arab_Democratic_Republic",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sahrawi_Arab_Democratic_Republic.png"
+    },
+    {
+      "name": "Saint_Kitts_And_Nevis",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Saint_Kitts_And_Nevis.png"
+    },
+    {
+      "name": "Samoa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Samoa.png"
+    },
+    {
+      "name": "San_Marino",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/San_Marino.png"
+    },
+    {
+      "name": "Sao_Tome_And_Prince",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sao_Tome_And_Prince.png"
+    },
+    {
+      "name": "Sardinia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sardinia.png"
+    },
+    {
+      "name": "Saudi_Arabia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Saudi_Arabia.png"
+    },
+    {
+      "name": "Scotland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Scotland.png"
+    },
+    {
+      "name": "Senegal",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Senegal.png"
+    },
+    {
+      "name": "Serbia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Serbia.png"
+    },
+    {
+      "name": "Seychelles",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Seychelles.png"
+    },
+    {
+      "name": "Sicily",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sicily.png"
+    },
+    {
+      "name": "Sierra_Leone",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sierra_Leone.png"
+    },
+    {
+      "name": "Singapore",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Singapore.png"
+    },
+    {
+      "name": "Sint_Eustatius",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sint_Eustatius.png"
+    },
+    {
+      "name": "Sint_Maarten",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sint_Maarten.png"
+    },
+    {
+      "name": "Slovakia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Slovakia.png"
+    },
+    {
+      "name": "Slovenia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Slovenia.png"
+    },
+    {
+      "name": "Solomon_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Solomon_Islands.png"
+    },
+    {
+      "name": "Somalia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Somalia.png"
+    },
+    {
+      "name": "Somaliland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Somaliland.png"
+    },
+    {
+      "name": "South_Africa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/South_Africa.png"
+    },
+    {
+      "name": "South_Korea",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/South_Korea.png"
+    },
+    {
+      "name": "South_Sudan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/South_Sudan.png"
+    },
+    {
+      "name": "Spain",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Spain.png"
+    },
+    {
+      "name": "Sri_Lanka",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sri_Lanka.png"
+    },
+    {
+      "name": "St_Barts",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/St_Barts.png"
+    },
+    {
+      "name": "St_Lucia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/St_Lucia.png"
+    },
+    {
+      "name": "St_Vincent_And_The_Grenadines",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/St_Vincent_And_The_Grenadines.png"
+    },
+    {
+      "name": "Sudan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sudan.png"
+    },
+    {
+      "name": "Suriname",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Suriname.png"
+    },
+    {
+      "name": "Swaziland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Swaziland.png"
+    },
+    {
+      "name": "Sweden",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sweden.png"
+    },
+    {
+      "name": "Switzerland",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Switzerland.png"
+    },
+    {
+      "name": "Syria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Syria.png"
+    },
+    {
+      "name": "Taiwan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Taiwan.png"
+    },
+    {
+      "name": "Tajikistan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tajikistan.png"
+    },
+    {
+      "name": "Tanzania",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tanzania.png"
+    },
+    {
+      "name": "Thailand",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Thailand.png"
+    },
+    {
+      "name": "Tibet",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tibet.png"
+    },
+    {
+      "name": "Togo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Togo.png"
+    },
+    {
+      "name": "Tokelau",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tokelau.png"
+    },
+    {
+      "name": "Tonga",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tonga.png"
+    },
+    {
+      "name": "Transnistria",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Transnistria.png"
+    },
+    {
+      "name": "Trinidad_And_Tobago",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Trinidad_And_Tobago.png"
+    },
+    {
+      "name": "Tunisia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tunisia.png"
+    },
+    {
+      "name": "Turkey",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Turkey.png"
+    },
+    {
+      "name": "Turkmenistan",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Turkmenistan.png"
+    },
+    {
+      "name": "Turks_And_Caicos",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Turks_And_Caicos.png"
+    },
+    {
+      "name": "Tuvalu",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tuvalu.png"
+    },
+    {
+      "name": "Uganda",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Uganda.png"
+    },
+    {
+      "name": "Ukraine",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ukraine.png"
+    },
+    {
+      "name": "United_Arab_Emirates",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Arab_Emirates.png"
+    },
+    {
+      "name": "United_Kingdom",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Kingdom.png"
+    },
+    {
+      "name": "United_Nations",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Nations.png"
+    },
+    {
+      "name": "United_States",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png"
+    },
+    {
+      "name": "Uruguay",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Uruguay.png"
+    },
+    {
+      "name": "Uzbekistn",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Uzbekistn.png"
+    },
+    {
+      "name": "Vanuatu",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Vanuatu.png"
+    },
+    {
+      "name": "Vatican_City",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Vatican_City.png"
+    },
+    {
+      "name": "Venezuela",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Venezuela.png"
+    },
+    {
+      "name": "Vietnam",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Vietnam.png"
+    },
+    {
+      "name": "Virgin_Islands",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Virgin_Islands.png"
+    },
+    {
+      "name": "Wales",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Wales.png"
+    },
+    {
+      "name": "Yemen",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Yemen.png"
+    },
+    {
+      "name": "Zambia",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Zambia.png"
+    },
+    {
+      "name": "Zimbabwe",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Zimbabwe.png"
+    },
+    {
+      "name": "Air_Bnb",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Air_Bnb.png"
+    },
+    {
+      "name": "Amazon",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Amazon.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Apple.png"
+    },
+    {
+      "name": "Badoo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Badoo.png"
+    },
+    {
+      "name": "Bebo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Bebo.png"
+    },
+    {
+      "name": "Behance",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Behance.png"
+    },
+    {
+      "name": "Buzznet",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Buzznet.png"
+    },
+    {
+      "name": "Classmates",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Classmates.png"
+    },
+    {
+      "name": "Daily_Motion",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Daily_Motion.png"
+    },
+    {
+      "name": "Delicious",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Delicious.png"
+    },
+    {
+      "name": "deviantART",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/deviantART.png"
+    },
+    {
+      "name": "Diaspora",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Diaspora.png"
+    },
+    {
+      "name": "Dots",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Dots.png"
+    },
+    {
+      "name": "Dribbble",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Dribbble.png"
+    },
+    {
+      "name": "Ello",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Ello.png"
+    },
+    {
+      "name": "Etsy",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Etsy.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Facebook.png"
+    },
+    {
+      "name": "FilmAffinity",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/FilmAffinity.png"
+    },
+    {
+      "name": "Flickr",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Flickr.png"
+    },
+    {
+      "name": "Foursquare",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Foursquare.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/GitHub.png"
+    },
+    {
+      "name": "Google_Plus",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Google_Plus.png"
+    },
+    {
+      "name": "Hi5",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Hi5.png"
+    },
+    {
+      "name": "Howcast",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Howcast.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Instagram.png"
+    },
+    {
+      "name": "Kickstarter",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Kickstarter.png"
+    },
+    {
+      "name": "Lastfm",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Lastfm.png"
+    },
+    {
+      "name": "Line",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Line.png"
+    },
+    {
+      "name": "Linkedin",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Linkedin.png"
+    },
+    {
+      "name": "LiveJournal",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/LiveJournal.png"
+    },
+    {
+      "name": "Medium",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Medium.png"
+    },
+    {
+      "name": "Meetup",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Meetup.png"
+    },
+    {
+      "name": "Meta",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Meta.png"
+    },
+    {
+      "name": "Myspace",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Myspace.png"
+    },
+    {
+      "name": "NextDoor",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/NextDoor.png"
+    },
+    {
+      "name": "Path",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Path.png"
+    },
+    {
+      "name": "Paypal",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Paypal.png"
+    },
+    {
+      "name": "Periscope",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Periscope.png"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Pinterest.png"
+    },
+    {
+      "name": "Quora",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Quora.png"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Reddit.png"
+    },
+    {
+      "name": "RenRen",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/RenRen.png"
+    },
+    {
+      "name": "ReverbNation",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/ReverbNation.png"
+    },
+    {
+      "name": "Sina_Weibo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Sina_Weibo.png"
+    },
+    {
+      "name": "Skype",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Skype.png"
+    },
+    {
+      "name": "Skyrock",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Skyrock.png"
+    },
+    {
+      "name": "Snapchat",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Snapchat.png"
+    },
+    {
+      "name": "Snapfish",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Snapfish.png"
+    },
+    {
+      "name": "SoundCloud",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/SoundCloud.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Spotify.png"
+    },
+    {
+      "name": "StumbleUpon",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/StumbleUpon.png"
+    },
+    {
+      "name": "Tagged",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Tagged.png"
+    },
+    {
+      "name": "Taringa",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Taringa.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Telegram.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/TikTok.png"
+    },
+    {
+      "name": "Tinder",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Tinder.png"
+    },
+    {
+      "name": "Tout",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Tout.png"
+    },
+    {
+      "name": "TripAdvisor",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/TripAdvisor.png"
+    },
+    {
+      "name": "Tumblr",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Tumblr.png"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Twitter.png"
+    },
+    {
+      "name": "Uber",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Uber.png"
+    },
+    {
+      "name": "Viadeo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Viadeo.png"
+    },
+    {
+      "name": "Vimeo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Vimeo.png"
+    },
+    {
+      "name": "VK",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/VK.png"
+    },
+    {
+      "name": "We_Heart_It",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/We_Heart_It.png"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/WhatsApp.png"
+    },
+    {
+      "name": "XING",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/XING.png"
+    },
+    {
+      "name": "Yelp",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Yelp.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/YouTube.png"
+    },
+    {
+      "name": "Airport",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Airport.png"
+    },
+    {
+      "name": "Alibaba",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Alibaba.png"
+    },
+    {
+      "name": "Auto_Speed",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Auto_Speed.png"
+    },
+    {
+      "name": "Available",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Available.png"
+    },
+    {
+      "name": "BiliBili",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/BiliBili.png"
+    },
+    {
+      "name": "Carrier",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Carrier.png"
+    },
+    {
+      "name": "Clubhouse",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Clubhouse.png"
+    },
+    {
+      "name": "DingTalk",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/DingTalk.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Final.png"
+    },
+    {
+      "name": "Game",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Game.png"
+    },
+    {
+      "name": "KittyLink",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/KittyLink.png"
+    },
+    {
+      "name": "Map",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Map.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Microsoft.png"
+    },
+    {
+      "name": "NetEase",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/NetEase.png"
+    },
+    {
+      "name": "NetEase_Music",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/NetEase_Music.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Netflix.png"
+    },
+    {
+      "name": "Oracle",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Oracle.png"
+    },
+    {
+      "name": "Reject.orig",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Reject.orig.png"
+    },
+    {
+      "name": "Reject",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Reject.png"
+    },
+    {
+      "name": "RoundRobin",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/RoundRobin.png"
+    },
+    {
+      "name": "Select",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Select.png"
+    },
+    {
+      "name": "Speedtest",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Speedtest.png"
+    },
+    {
+      "name": "SSID",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/SSID.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Steam.png"
+    },
+    {
+      "name": "Streaming",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Streaming.png"
+    },
+    {
+      "name": "StreamingSE",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/StreamingSE.png"
+    },
+    {
+      "name": "TAG",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/TAG.png"
+    },
+    {
+      "name": "Tencent",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Tencent.png"
+    },
+    {
+      "name": "TencentVideo",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/TencentVideo.png"
+    },
+    {
+      "name": "Video",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Video.png"
+    },
+    {
+      "name": "WeChat",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/WeChat.png"
+    },
+    {
+      "name": "XiaoHongShu",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/XiaoHongShu.png"
+    },
+    {
+      "name": "YTOO",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/YTOO.png"
+    },
+    {
+      "name": "Zoom",
+      "url": "https://cdn.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Zoom.png"
+    }
+  ]
+}

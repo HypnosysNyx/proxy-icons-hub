@@ -1,0 +1,682 @@
+{
+  "name": "Centralmatrix3 Scripts",
+  "description": "Surge/Stash/QuanX 黑白与彩色策略图库",
+  "icons": [
+    {
+      "name": "Clash",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/Clash.png"
+    },
+    {
+      "name": "Egern",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/Egern.png"
+    },
+    {
+      "name": "Loon",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/Loon.png"
+    },
+    {
+      "name": "Matrix",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/Matrix.png"
+    },
+    {
+      "name": "QuantumultX",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/QuantumultX.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/Shadowrocket.png"
+    },
+    {
+      "name": "Sing-box",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/Sing-box.png"
+    },
+    {
+      "name": "Stash",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/Stash.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Basic/Surge.png"
+    },
+    {
+      "name": "12306",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/12306.png"
+    },
+    {
+      "name": "AbemaTV",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/AbemaTV.png"
+    },
+    {
+      "name": "Adblock",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Adblock.png"
+    },
+    {
+      "name": "Airport",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Airport.png"
+    },
+    {
+      "name": "Apple-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Apple-v1.png"
+    },
+    {
+      "name": "Apple-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Apple-v2.png"
+    },
+    {
+      "name": "AppStore",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/AppStore.png"
+    },
+    {
+      "name": "ASN",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/ASN.png"
+    },
+    {
+      "name": "AU",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/AU.png"
+    },
+    {
+      "name": "Available",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Available.png"
+    },
+    {
+      "name": "BetaHub",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/BetaHub.png"
+    },
+    {
+      "name": "BiliBili-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/BiliBili-v1.png"
+    },
+    {
+      "name": "BiliBili-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/BiliBili-v2.png"
+    },
+    {
+      "name": "CA",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/CA.png"
+    },
+    {
+      "name": "China",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/China.png"
+    },
+    {
+      "name": "Clash",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Clash.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/CN.png"
+    },
+    {
+      "name": "Copilot-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Copilot-v1.png"
+    },
+    {
+      "name": "Copilot-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Copilot-v2.png"
+    },
+    {
+      "name": "Copilot-v3",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Copilot-v3.png"
+    },
+    {
+      "name": "DE",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/DE.png"
+    },
+    {
+      "name": "Egern",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Egern.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Final.png"
+    },
+    {
+      "name": "FR",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/FR.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/GitHub.png"
+    },
+    {
+      "name": "Global",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Global.png"
+    },
+    {
+      "name": "Gmail",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Gmail.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Google.png"
+    },
+    {
+      "name": "GoogleVoice",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/GoogleVoice.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/HK.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Instagram.png"
+    },
+    {
+      "name": "IQiYi-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/IQiYi-v1.png"
+    },
+    {
+      "name": "IQiYi-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/IQiYi-v2.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/JP.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/KR.png"
+    },
+    {
+      "name": "Lab",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Lab.png"
+    },
+    {
+      "name": "Loon",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Loon.png"
+    },
+    {
+      "name": "MO",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/MO.png"
+    },
+    {
+      "name": "NetEaseMusic",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/NetEaseMusic.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Netflix.png"
+    },
+    {
+      "name": "Niconico",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Niconico.png"
+    },
+    {
+      "name": "Nintendo",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Nintendo.png"
+    },
+    {
+      "name": "Notion",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Notion.png"
+    },
+    {
+      "name": "OneDrive",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/OneDrive.png"
+    },
+    {
+      "name": "OpenAI-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/OpenAI-v1.png"
+    },
+    {
+      "name": "OpenAI-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/OpenAI-v2.png"
+    },
+    {
+      "name": "OpenAI-v3",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/OpenAI-v3.png"
+    },
+    {
+      "name": "Panda",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Panda.png"
+    },
+    {
+      "name": "QQ",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/QQ.png"
+    },
+    {
+      "name": "QuantumultX",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/QuantumultX.png"
+    },
+    {
+      "name": "Rocket",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Rocket.png"
+    },
+    {
+      "name": "Rookie",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Rookie.png"
+    },
+    {
+      "name": "RU",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/RU.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/SG.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Shadowrocket.png"
+    },
+    {
+      "name": "Sing-box",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Sing-box.png"
+    },
+    {
+      "name": "Speedtest",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Speedtest.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Spotify.png"
+    },
+    {
+      "name": "SSID",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/SSID.png"
+    },
+    {
+      "name": "Stack",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Stack.png"
+    },
+    {
+      "name": "Stash",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Stash.png"
+    },
+    {
+      "name": "Static",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Static.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Steam.png"
+    },
+    {
+      "name": "Streaming",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Streaming.png"
+    },
+    {
+      "name": "StreamingCN",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/StreamingCN.png"
+    },
+    {
+      "name": "StreamingSE",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/StreamingSE.png"
+    },
+    {
+      "name": "Sub-Store",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Sub-Store.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Surge.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Telegram.png"
+    },
+    {
+      "name": "TestFlight",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/TestFlight.png"
+    },
+    {
+      "name": "TH",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/TH.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/TikTok.png"
+    },
+    {
+      "name": "TR",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/TR.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/TW.png"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/Twitter.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/UK.png"
+    },
+    {
+      "name": "UrlTest",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/UrlTest.png"
+    },
+    {
+      "name": "US",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/US.png"
+    },
+    {
+      "name": "VN",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/VN.png"
+    },
+    {
+      "name": "XD",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Black/XD.png"
+    },
+    {
+      "name": "12306",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/12306.png"
+    },
+    {
+      "name": "AbemaTV",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/AbemaTV.png"
+    },
+    {
+      "name": "Adblock",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Adblock.png"
+    },
+    {
+      "name": "Airport",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Airport.png"
+    },
+    {
+      "name": "Apple-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Apple-v1.png"
+    },
+    {
+      "name": "Apple-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Apple-v2.png"
+    },
+    {
+      "name": "AppStore",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/AppStore.png"
+    },
+    {
+      "name": "ASN",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/ASN.png"
+    },
+    {
+      "name": "AU",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/AU.png"
+    },
+    {
+      "name": "Available",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Available.png"
+    },
+    {
+      "name": "BetaHub",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/BetaHub.png"
+    },
+    {
+      "name": "BiliBili-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/BiliBili-v1.png"
+    },
+    {
+      "name": "BiliBili-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/BiliBili-v2.png"
+    },
+    {
+      "name": "CA",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/CA.png"
+    },
+    {
+      "name": "China",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/China.png"
+    },
+    {
+      "name": "Clash",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Clash.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/CN.png"
+    },
+    {
+      "name": "Copilot-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Copilot-v1.png"
+    },
+    {
+      "name": "Copilot-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Copilot-v2.png"
+    },
+    {
+      "name": "Copilot-v3",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Copilot-v3.png"
+    },
+    {
+      "name": "DE",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/DE.png"
+    },
+    {
+      "name": "Egern",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Egern.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Final.png"
+    },
+    {
+      "name": "FR",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/FR.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/GitHub.png"
+    },
+    {
+      "name": "Global",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Global.png"
+    },
+    {
+      "name": "Gmail",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Gmail.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Google.png"
+    },
+    {
+      "name": "GoogleVoice",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/GoogleVoice.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/HK.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Instagram.png"
+    },
+    {
+      "name": "IQiYi-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/IQiYi-v1.png"
+    },
+    {
+      "name": "IQiYi-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/IQiYi-v2.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/JP.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/KR.png"
+    },
+    {
+      "name": "Lab",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Lab.png"
+    },
+    {
+      "name": "Loon",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Loon.png"
+    },
+    {
+      "name": "MO",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/MO.png"
+    },
+    {
+      "name": "NetEaseMusic",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/NetEaseMusic.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Netflix.png"
+    },
+    {
+      "name": "Niconico",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Niconico.png"
+    },
+    {
+      "name": "Nintendo",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Nintendo.png"
+    },
+    {
+      "name": "Notion",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Notion.png"
+    },
+    {
+      "name": "OneDrive",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/OneDrive.png"
+    },
+    {
+      "name": "OpenAI-v1",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/OpenAI-v1.png"
+    },
+    {
+      "name": "OpenAI-v2",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/OpenAI-v2.png"
+    },
+    {
+      "name": "OpenAI-v3",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/OpenAI-v3.png"
+    },
+    {
+      "name": "Panda",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Panda.png"
+    },
+    {
+      "name": "QQ",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/QQ.png"
+    },
+    {
+      "name": "QuantumultX",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/QuantumultX.png"
+    },
+    {
+      "name": "Rocket",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Rocket.png"
+    },
+    {
+      "name": "Rookie",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Rookie.png"
+    },
+    {
+      "name": "RU",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/RU.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/SG.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Shadowrocket.png"
+    },
+    {
+      "name": "Sing-box",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Sing-box.png"
+    },
+    {
+      "name": "Speedtest",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Speedtest.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Spotify.png"
+    },
+    {
+      "name": "SSID",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/SSID.png"
+    },
+    {
+      "name": "Stack",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Stack.png"
+    },
+    {
+      "name": "Stash",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Stash.png"
+    },
+    {
+      "name": "Static",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Static.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Steam.png"
+    },
+    {
+      "name": "Streaming",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Streaming.png"
+    },
+    {
+      "name": "StreamingCN",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/StreamingCN.png"
+    },
+    {
+      "name": "StreamingSE",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/StreamingSE.png"
+    },
+    {
+      "name": "Sub-Store",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Sub-Store.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Surge.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Telegram.png"
+    },
+    {
+      "name": "TestFlight",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/TestFlight.png"
+    },
+    {
+      "name": "TH",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/TH.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/TikTok.png"
+    },
+    {
+      "name": "TR",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/TR.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/TW.png"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/Twitter.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/UK.png"
+    },
+    {
+      "name": "UrlTest",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/UrlTest.png"
+    },
+    {
+      "name": "US",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/US.png"
+    },
+    {
+      "name": "VN",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/VN.png"
+    },
+    {
+      "name": "XD",
+      "url": "https://cdn.jsdelivr.net/gh/Centralmatrix3/Scripts@master/Gallery/Color/XD.png"
+    }
+  ]
+}
