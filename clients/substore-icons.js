@@ -1,5 +1,5 @@
 // proxy-icons-hub · Sub-Store 脚本操作符
-// 生成时间：2026-12-16T18:03:02Z（由 scripts/build.py 动态生成，请勿手改）
+// 生成时间：2026-12-21T10:08:25Z（由 scripts/build.py 动态生成，请勿手改）
 //
 // 用法：在 Sub-Store 的订阅 / 组合订阅中添加「脚本操作」操作符，
 // 粘贴本文件全部内容（或填入本文件在你仓库中的 Raw / jsDelivr 链接）。

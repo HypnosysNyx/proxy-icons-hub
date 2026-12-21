@@ -1,5 +1,5 @@
 // proxy-icons-hub · Mihomo / Clash Verge Rev / FlClash 全局覆写脚本
-// 生成时间：2026-12-16T18:03:02Z（由 scripts/build.py 动态生成，请勿手改）
+// 生成时间：2026-12-21T10:08:25Z（由 scripts/build.py 动态生成，请勿手改）
 //
 // 用法：
 //   - Clash Verge Rev：订阅右键 -> 编辑覆写脚本（或全局扩展脚本），粘贴本文件全部内容。

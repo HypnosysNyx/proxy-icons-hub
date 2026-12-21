@@ -1,7 +1,7 @@
 {
   "name": "proxy-icons-hub surge icon map",
   "description": "常见策略组与服务的图标 URL 映射（Surge / Shadowrocket / Sing-box 可直接取用 jsdelivr 或 raw 字段）",
-  "generated_at": "2026-12-16T18:03:02Z",
+  "generated_at": "2026-12-21T10:08:25Z",
   "icons": {
     "hong-kong": {
       "label": "香港",
